@@ -223,8 +223,6 @@ The list of plugins:
   — add a table of contents (TOC) to the page
 * [`rehype-truncate`](https://github.com/luk707/rehype-truncate)
   — truncate HTML while preserving its structure
-* [`rehype-twemojify`](https://github.com/cliid/rehype-twemojify)
-  — turn emoji shortcodes into twemoji
 * [`rehype-twoslash`](https://github.com/rehypejs/rehype-twoslash)
   — process JavaScript and TypeScript code with `twoslash` and highlight it
   with `starry-night`
