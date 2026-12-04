@@ -357,86 +357,86 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 <!-- Definitions -->
 
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
-
-[build]: https://github.com/rehypejs/rehype/actions
-
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
-
-[coverage]: https://codecov.io/github/rehypejs/rehype
-
-[downloads-badge]: https://img.shields.io/npm/dm/rehype-stringify.svg
-
-[downloads]: https://www.npmjs.com/package/rehype-stringify
-
-[size-badge]: https://img.shields.io/bundlejs/size/rehype-stringify
-
-[size]: https://bundlejs.com/?q=rehype-stringify
-
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
-
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
-
-[collective]: https://opencollective.com/unified
-
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
-
-[chat]: https://github.com/rehypejs/rehype/discussions
-
-[health]: https://github.com/rehypejs/.github
-
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
-
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
-
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
-
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
-
-[license]: https://github.com/rehypejs/rehype/blob/main/license
-
-[author]: https://wooorm.com
-
-[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
-
-[npm]: https://docs.npmjs.com/cli/install
-
-[esmsh]: https://esm.sh
-
-[unified]: https://github.com/unifiedjs/unified
-
-[rehype]: https://github.com/rehypejs/rehype
-
-[hast]: https://github.com/syntax-tree/hast
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
-
-[typescript]: https://www.typescriptlang.org
-
-[rehype-parse]: ../rehype-parse/
-
-[rehype-core]: ../rehype/
-
-[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
-
-[rehype-format]: https://github.com/rehypejs/rehype-format
-
-[rehype-minify]: https://github.com/rehypejs/rehype-minify
-
-[rehype-dom-stringify]: https://github.com/rehypejs/rehype-dom/tree/main/packages/rehype-dom-stringify
-
-[hast-util-to-html]: https://github.com/syntax-tree/hast-util-to-html
-
-[xast-util-to-xml]: https://github.com/syntax-tree/xast-util-to-xml
-
-[html-void-elements]: https://github.com/wooorm/html-void-elements
-
-<!-- To do: use `remark-rehype` link if that’s released? -->
-
-[raw]: https://github.com/syntax-tree/mdast-util-to-hast?tab=readme-ov-file#raw
-
 [api-character-references]: #characterreferences
 
 [api-options]: #options
 
 [api-rehype-stringify]: #unifieduserehypestringify-options
+
+[author]: https://wooorm.com
+
+[backers-badge]: https://opencollective.com/unified/backers/badge.svg
+
+[build]: https://github.com/rehypejs/rehype/actions
+
+[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
+
+[chat]: https://github.com/rehypejs/rehype/discussions
+
+[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+
+[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+
+[collective]: https://opencollective.com/unified
+
+[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+
+[coverage]: https://codecov.io/github/rehypejs/rehype
+
+[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
+
+[downloads]: https://www.npmjs.com/package/rehype-stringify
+
+[downloads-badge]: https://img.shields.io/npm/dm/rehype-stringify.svg
+
+[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
+
+[esmsh]: https://esm.sh
+
+[hast]: https://github.com/syntax-tree/hast
+
+[hast-util-to-html]: https://github.com/syntax-tree/hast-util-to-html
+
+[health]: https://github.com/rehypejs/.github
+
+[html-void-elements]: https://github.com/wooorm/html-void-elements
+
+[license]: https://github.com/rehypejs/rehype/blob/main/license
+
+[npm]: https://docs.npmjs.com/cli/install
+
+<!-- To do: use `remark-rehype` link if that’s released? -->
+
+[raw]: https://github.com/syntax-tree/mdast-util-to-hast?tab=readme-ov-file#raw
+
+[rehype]: https://github.com/rehypejs/rehype
+
+[rehype-core]: ../rehype/
+
+[rehype-dom-stringify]: https://github.com/rehypejs/rehype-dom/tree/main/packages/rehype-dom-stringify
+
+[rehype-format]: https://github.com/rehypejs/rehype-format
+
+[rehype-minify]: https://github.com/rehypejs/rehype-minify
+
+[rehype-parse]: ../rehype-parse/
+
+[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+
+[security]: https://github.com/rehypejs/.github/blob/main/security.md
+
+[size]: https://bundlejs.com/?q=rehype-stringify
+
+[size-badge]: https://img.shields.io/bundlejs/size/rehype-stringify
+
+[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+
+[support]: https://github.com/rehypejs/.github/blob/main/support.md
+
+[typescript]: https://www.typescriptlang.org
+
+[unified]: https://github.com/unifiedjs/unified
+
+[xast-util-to-xml]: https://github.com/syntax-tree/xast-util-to-xml
+
+[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting

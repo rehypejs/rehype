@@ -298,80 +298,80 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 <!-- Definitions -->
 
-[logo]: https://raw.githubusercontent.com/rehypejs/rehype/cb624bd/logo.svg?sanitize=true
-
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
-
-[build]: https://github.com/rehypejs/rehype/actions
-
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
-
-[coverage]: https://codecov.io/github/rehypejs/rehype
-
-[downloads-badge]: https://img.shields.io/npm/dm/rehype.svg
-
-[downloads]: https://www.npmjs.com/package/rehype
-
-[size-badge]: https://img.shields.io/bundlejs/size/rehype
-
-[size]: https://bundlejs.com/?q=rehype
-
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
-
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
-
-[collective]: https://opencollective.com/unified
-
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
-
-[chat]: https://github.com/rehypejs/rehype/discussions
-
-[health]: https://github.com/rehypejs/.github
-
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
-
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
-
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
-
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
-
-[license]: license
-
 [author]: https://wooorm.com
-
-[unified]: https://github.com/unifiedjs/unified
-
-[types-hast]: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/hast
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
-
-[typescript]: https://www.typescriptlang.org
-
-[mdn]: https://developer.mozilla.org/docs/Web/HTML
-
-[html]: https://html.spec.whatwg.org/multipage/
-
-[site]: https://unifiedjs.com
-
-[topic]: https://github.com/topics/rehype-plugin
-
-[hast]: https://github.com/syntax-tree/hast
 
 [awesome-rehype]: https://github.com/rehypejs/awesome-rehype
 
-[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+[backers-badge]: https://opencollective.com/unified/backers/badge.svg
 
-[rehype-parse]: packages/rehype-parse/
+[build]: https://github.com/rehypejs/rehype/actions
 
-[rehype-stringify]: packages/rehype-stringify/
+[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
 
-[rehype-core]: packages/rehype/
+[chat]: https://github.com/rehypejs/rehype/discussions
 
-[rehype-cli]: packages/rehype-cli/
+[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
 
-[list-of-plugins]: doc/plugins.md#list-of-plugins
+[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+
+[collective]: https://opencollective.com/unified
 
 [contribute]: #contribute
 
+[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+
+[coverage]: https://codecov.io/github/rehypejs/rehype
+
+[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
+
+[downloads]: https://www.npmjs.com/package/rehype
+
+[downloads-badge]: https://img.shields.io/npm/dm/rehype.svg
+
+[hast]: https://github.com/syntax-tree/hast
+
+[health]: https://github.com/rehypejs/.github
+
+[html]: https://html.spec.whatwg.org/multipage/
+
+[license]: license
+
+[list-of-plugins]: doc/plugins.md#list-of-plugins
+
+[logo]: https://raw.githubusercontent.com/rehypejs/rehype/cb624bd/logo.svg?sanitize=true
+
+[mdn]: https://developer.mozilla.org/docs/Web/HTML
+
+[rehype-cli]: packages/rehype-cli/
+
+[rehype-core]: packages/rehype/
+
+[rehype-parse]: packages/rehype-parse/
+
+[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+
+[rehype-stringify]: packages/rehype-stringify/
+
+[security]: https://github.com/rehypejs/.github/blob/main/security.md
+
+[site]: https://unifiedjs.com
+
+[size]: https://bundlejs.com/?q=rehype
+
+[size-badge]: https://img.shields.io/bundlejs/size/rehype
+
 [sponsor]: #sponsor
+
+[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+
+[support]: https://github.com/rehypejs/.github/blob/main/support.md
+
+[topic]: https://github.com/topics/rehype-plugin
+
+[types-hast]: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/hast
+
+[typescript]: https://www.typescriptlang.org
+
+[unified]: https://github.com/unifiedjs/unified
+
+[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting

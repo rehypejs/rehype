@@ -281,30 +281,30 @@ and create a pull request to add the plugin here on this page!
 
 <!--Definitions:-->
 
+[awesome-rehype]: https://github.com/rehypejs/awesome-rehype
+
+[config-file-use]: https://github.com/unifiedjs/unified-engine/blob/main/doc/configure.md#plugins
+
+[discussions]: https://github.com/rehypejs/rehype/discussions
+
+[guide]: https://unifiedjs.com/learn/guide/create-a-plugin/
+
+[hast-util]: https://github.com/syntax-tree/hast#list-of-utilities
+
 [logo]: https://raw.githubusercontent.com/rehypejs/rehype/cb624bd/logo.svg?sanitize=true
 
 [rehype]: https://github.com/rehypejs/rehype
 
-[awesome-rehype]: https://github.com/rehypejs/awesome-rehype
+[remark-plugins]: https://github.com/remarkjs/remark/blob/main/doc/plugins.md#list-of-plugins
 
 [topic]: https://github.com/topics/rehype-plugin
 
-[hast-util]: https://github.com/syntax-tree/hast#list-of-utilities
+[unified-args-use]: https://github.com/unifiedjs/unified-args#--use-plugin
+
+[unified-plugins]: https://github.com/unifiedjs/unified#plugin
+
+[unified-use]: https://github.com/unifiedjs/unified#processoruseplugin-options
 
 [unist-util]: https://github.com/syntax-tree/unist#unist-utilities
 
 [vfile-util]: https://github.com/vfile/vfile#utilities
-
-[unified-use]: https://github.com/unifiedjs/unified#processoruseplugin-options
-
-[unified-args-use]: https://github.com/unifiedjs/unified-args#--use-plugin
-
-[config-file-use]: https://github.com/unifiedjs/unified-engine/blob/main/doc/configure.md#plugins
-
-[unified-plugins]: https://github.com/unifiedjs/unified#plugin
-
-[guide]: https://unifiedjs.com/learn/guide/create-a-plugin/
-
-[discussions]: https://github.com/rehypejs/rehype/discussions
-
-[remark-plugins]: https://github.com/remarkjs/remark/blob/main/doc/plugins.md#list-of-plugins

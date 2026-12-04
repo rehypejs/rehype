@@ -23,6 +23,8 @@ export default function rehypeStringify(options) {
   self.compiler = compiler
 
   /**
+   * Serialize a tree.
+   *
    * @param {Root} tree
    *   Tree.
    * @returns {string}

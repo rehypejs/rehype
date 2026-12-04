@@ -153,7 +153,7 @@ console.log(String(file))
 
 …yields:
 
-```txt
+```text
 1:21-1:21 warning Unexpected duplicate attribute duplicate-attribute hast-util-from-html
 
 ⚠ 1 warning
@@ -285,70 +285,70 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 <!-- Definitions -->
 
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
-
-[build]: https://github.com/rehypejs/rehype/actions
-
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
-
-[coverage]: https://codecov.io/github/rehypejs/rehype
-
-[downloads-badge]: https://img.shields.io/npm/dm/rehype.svg
-
-[downloads]: https://www.npmjs.com/package/rehype
-
-[size-badge]: https://img.shields.io/bundlejs/size/rehype
-
-[size]: https://bundlejs.com/?q=rehype
-
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
-
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
-
-[collective]: https://opencollective.com/unified
-
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
-
-[chat]: https://github.com/rehypejs/rehype/discussions
-
-[health]: https://github.com/rehypejs/.github
-
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
-
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
-
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
-
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
-
-[license]: https://github.com/rehypejs/rehype/blob/main/license
+[api-rehype]: #rehype-1
 
 [author]: https://wooorm.com
 
-[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
+[backers-badge]: https://opencollective.com/unified/backers/badge.svg
 
-[npm]: https://docs.npmjs.com/cli/install
+[build]: https://github.com/rehypejs/rehype/actions
+
+[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
+
+[chat]: https://github.com/rehypejs/rehype/discussions
+
+[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+
+[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+
+[collective]: https://opencollective.com/unified
+
+[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+
+[coverage]: https://codecov.io/github/rehypejs/rehype
+
+[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
+
+[downloads]: https://www.npmjs.com/package/rehype
+
+[downloads-badge]: https://img.shields.io/npm/dm/rehype.svg
+
+[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
 
 [esmsh]: https://esm.sh
 
-[unified]: https://github.com/unifiedjs/unified
+[hast]: https://github.com/syntax-tree/hast
+
+[health]: https://github.com/rehypejs/.github
+
+[license]: https://github.com/rehypejs/rehype/blob/main/license
+
+[npm]: https://docs.npmjs.com/cli/install
 
 [rehype]: https://github.com/rehypejs/rehype
 
-[hast]: https://github.com/syntax-tree/hast
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
-
-[typescript]: https://www.typescriptlang.org
-
-[rehype-parse]: ../rehype-parse/
-
-[rehype-stringify]: ../rehype-stringify/
-
 [rehype-cli]: ../rehype-cli/
-
-[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
 
 [rehype-dom]: https://github.com/rehypejs/rehype-dom/tree/main/packages/rehype-dom
 
-[api-rehype]: #rehype-1
+[rehype-parse]: ../rehype-parse/
+
+[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+
+[rehype-stringify]: ../rehype-stringify/
+
+[security]: https://github.com/rehypejs/.github/blob/main/security.md
+
+[size]: https://bundlejs.com/?q=rehype
+
+[size-badge]: https://img.shields.io/bundlejs/size/rehype
+
+[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+
+[support]: https://github.com/rehypejs/.github/blob/main/support.md
+
+[typescript]: https://www.typescriptlang.org
+
+[unified]: https://github.com/unifiedjs/unified
+
+[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting

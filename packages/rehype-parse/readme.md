@@ -503,80 +503,6 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 <!-- Definitions -->
 
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
-
-[build]: https://github.com/rehypejs/rehype/actions
-
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
-
-[coverage]: https://codecov.io/github/rehypejs/rehype
-
-[downloads-badge]: https://img.shields.io/npm/dm/rehype-parse.svg
-
-[downloads]: https://www.npmjs.com/package/rehype-parse
-
-[size-badge]: https://img.shields.io/bundlejs/size/rehype-parse
-
-[size]: https://bundlejs.com/?q=rehype-parse
-
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
-
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
-
-[collective]: https://opencollective.com/unified
-
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
-
-[chat]: https://github.com/rehypejs/rehype/discussions
-
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
-
-[health]: https://github.com/rehypejs/.github
-
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
-
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
-
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
-
-[license]: https://github.com/rehypejs/rehype/blob/main/license
-
-[author]: https://wooorm.com
-
-[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
-
-[npm]: https://docs.npmjs.com/cli/install
-
-[esmsh]: https://esm.sh
-
-[unified]: https://github.com/unifiedjs/unified
-
-[rehype]: https://github.com/rehypejs/rehype
-
-[hast]: https://github.com/syntax-tree/hast
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
-
-[typescript]: https://www.typescriptlang.org
-
-[hast-util-from-html]: https://github.com/syntax-tree/hast-util-from-html
-
-[hast-util-from-html-errors]: https://github.com/syntax-tree/hast-util-from-html#optionskey-in-errorcode
-
-[xast-util-from-xml]: https://github.com/syntax-tree/xast-util-from-xml
-
-[rehype-dom-parse]: https://github.com/rehypejs/rehype-dom/tree/main/packages/rehype-dom-parse
-
-[rehype-format]: https://github.com/rehypejs/rehype-format
-
-[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
-
-[parse-errors]: https://html.spec.whatwg.org/multipage/parsing.html#parse-errors
-
-[rehype-core]: ../rehype/
-
-[rehype-stringify]: ../rehype-stringify/
-
 [api-error-code]: #errorcode
 
 [api-error-severity]: #errorseverity
@@ -584,3 +510,77 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 [api-options]: #options
 
 [api-rehype-parse]: #unifieduserehypeparse-options
+
+[author]: https://wooorm.com
+
+[backers-badge]: https://opencollective.com/unified/backers/badge.svg
+
+[build]: https://github.com/rehypejs/rehype/actions
+
+[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
+
+[chat]: https://github.com/rehypejs/rehype/discussions
+
+[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+
+[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+
+[collective]: https://opencollective.com/unified
+
+[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+
+[coverage]: https://codecov.io/github/rehypejs/rehype
+
+[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
+
+[downloads]: https://www.npmjs.com/package/rehype-parse
+
+[downloads-badge]: https://img.shields.io/npm/dm/rehype-parse.svg
+
+[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
+
+[esmsh]: https://esm.sh
+
+[hast]: https://github.com/syntax-tree/hast
+
+[hast-util-from-html]: https://github.com/syntax-tree/hast-util-from-html
+
+[hast-util-from-html-errors]: https://github.com/syntax-tree/hast-util-from-html#optionskey-in-errorcode
+
+[health]: https://github.com/rehypejs/.github
+
+[license]: https://github.com/rehypejs/rehype/blob/main/license
+
+[npm]: https://docs.npmjs.com/cli/install
+
+[parse-errors]: https://html.spec.whatwg.org/multipage/parsing.html#parse-errors
+
+[rehype]: https://github.com/rehypejs/rehype
+
+[rehype-core]: ../rehype/
+
+[rehype-dom-parse]: https://github.com/rehypejs/rehype-dom/tree/main/packages/rehype-dom-parse
+
+[rehype-format]: https://github.com/rehypejs/rehype-format
+
+[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+
+[rehype-stringify]: ../rehype-stringify/
+
+[security]: https://github.com/rehypejs/.github/blob/main/security.md
+
+[size]: https://bundlejs.com/?q=rehype-parse
+
+[size-badge]: https://img.shields.io/bundlejs/size/rehype-parse
+
+[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+
+[support]: https://github.com/rehypejs/.github/blob/main/support.md
+
+[typescript]: https://www.typescriptlang.org
+
+[unified]: https://github.com/unifiedjs/unified
+
+[xast-util-from-xml]: https://github.com/syntax-tree/xast-util-from-xml
+
+[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting

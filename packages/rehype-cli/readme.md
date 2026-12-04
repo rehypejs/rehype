@@ -62,7 +62,7 @@ rehype index.html --use rehype-format --output
 The interface of `rehype-cli` is explained as follows on its help page
 (`rehype --help`):
 
-```txt
+```text
 Usage: rehype [options] [path | glob ...]
 
   CLI to process HTML with rehype
@@ -228,49 +228,45 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 <!-- Definitions -->
 
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
-
-[build]: https://github.com/rehypejs/rehype/actions
-
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
-
-[coverage]: https://codecov.io/github/rehypejs/rehype
-
-[downloads-badge]: https://img.shields.io/npm/dm/rehype-cli.svg
-
-[downloads]: https://www.npmjs.com/package/rehype-cli
-
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+[author]: https://wooorm.com
 
 [backers-badge]: https://opencollective.com/unified/backers/badge.svg
 
-[collective]: https://opencollective.com/unified
+[build]: https://github.com/rehypejs/rehype/actions
 
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
 
 [chat]: https://github.com/rehypejs/rehype/discussions
 
-[health]: https://github.com/rehypejs/.github
-
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
-
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
-
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
+[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
 
 [coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
 
-[license]: https://github.com/rehypejs/rehype/blob/main/license
+[collective]: https://opencollective.com/unified
 
-[author]: https://wooorm.com
+[config-file]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#config-files
+
+[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+
+[coverage]: https://codecov.io/github/rehypejs/rehype
+
+[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
+
+[downloads]: https://www.npmjs.com/package/rehype-cli
+
+[downloads-badge]: https://img.shields.io/npm/dm/rehype-cli.svg
 
 [esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
+
+[health]: https://github.com/rehypejs/.github
+
+[ignore-file]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#ignore-files
+
+[license]: https://github.com/rehypejs/rehype/blob/main/license
 
 [npm]: https://docs.npmjs.com/cli/install
 
 [rehype]: https://github.com/rehypejs/rehype
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
 
 [rehype-core]: ../rehype/
 
@@ -278,8 +274,12 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 [rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
 
-[config-file]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#config-files
+[security]: https://github.com/rehypejs/.github/blob/main/security.md
 
-[ignore-file]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#ignore-files
+[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+
+[support]: https://github.com/rehypejs/.github/blob/main/support.md
 
 [unified-args]: https://github.com/unifiedjs/unified-args#cli
+
+[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
