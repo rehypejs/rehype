@@ -2,6 +2,7 @@
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected end of file in CDATA",
     "line": 4,
     "name": "index.html:4:1-4:1",
@@ -21,7 +22,6 @@
     "ruleId": "eof-in-cdata",
     "source": "hast-util-from-html",
     "note": "Unexpected end of file. Expected `]]>` to close the CDATA",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-eof-in-cdata",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-eof-in-cdata"
   }
 ]

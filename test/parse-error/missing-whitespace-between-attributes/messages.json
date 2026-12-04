@@ -2,6 +2,7 @@
   {
     "column": 16,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing whitespace between attributes",
     "line": 2,
     "name": "index.html:2:16-2:16",
@@ -21,7 +22,6 @@
     "ruleId": "missing-whitespace-between-attributes",
     "source": "hast-util-from-html",
     "note": "Unexpected `c`. Expected ASCII whitespace instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-whitespace-between-attributes",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-whitespace-between-attributes"
   }
 ]

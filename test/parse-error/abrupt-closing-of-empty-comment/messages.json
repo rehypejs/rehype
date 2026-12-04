@@ -2,6 +2,7 @@
   {
     "column": 15,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected abruptly closed empty comment",
     "line": 3,
     "name": "index.html:3:15-3:15",
@@ -21,12 +22,12 @@
     "ruleId": "abrupt-closing-of-empty-comment",
     "source": "hast-util-from-html",
     "note": "Unexpected `>` or `->`. Expected `-->` to close comments",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-closing-of-empty-comment",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-closing-of-empty-comment"
   },
   {
     "column": 20,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected abruptly closed empty comment",
     "line": 4,
     "name": "index.html:4:20-4:20",
@@ -46,7 +47,6 @@
     "ruleId": "abrupt-closing-of-empty-comment",
     "source": "hast-util-from-html",
     "note": "Unexpected `>` or `->`. Expected `-->` to close comments",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-closing-of-empty-comment",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-closing-of-empty-comment"
   }
 ]

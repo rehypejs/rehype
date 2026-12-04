@@ -77,7 +77,7 @@ test('rehype', async function (t) {
   await t.test(
     'should prefer options given to `rehypeParse` over `settings`',
     async function () {
-      assert.deepEqual(
+      assert.equal(
         unified()
           .data('settings', {fragment: true})
           .use(rehypeParse, {fragment: false})
@@ -92,7 +92,7 @@ test('rehype', async function (t) {
   await t.test(
     'should prefer options given to `rehypeStringify` over `settings`',
     async function () {
-      assert.deepEqual(
+      assert.equal(
         unified()
           .data('settings', {quote: '"'})
           .use(rehypeParse, {fragment: true})
@@ -352,7 +352,7 @@ test('rehype', async function (t) {
   await t.test(
     'should emit fatal parse errors when the specific rule is `2`',
     async function () {
-      assert.deepEqual(
+      assert.equal(
         rehype()
           .data('settings', {
             emitParseErrors: true,
@@ -367,7 +367,7 @@ test('rehype', async function (t) {
   await t.test(
     'should emit warning parse errors when the specific rule is `1`',
     async function () {
-      assert.deepEqual(
+      assert.equal(
         rehype()
           .data('settings', {
             emitParseErrors: true,

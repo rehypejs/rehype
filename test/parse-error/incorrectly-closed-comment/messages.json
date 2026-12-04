@@ -2,6 +2,7 @@
   {
     "column": 9,
     "fatal": false,
+    "file": "index.html",
     "message": "Incorrectly closed comment",
     "line": 3,
     "name": "index.html:3:9-3:9",
@@ -21,7 +22,6 @@
     "ruleId": "incorrectly-closed-comment",
     "source": "hast-util-from-html",
     "note": "Unexpected `!`. Expected `-->` to close the comment",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-incorrectly-closed-comment",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-incorrectly-closed-comment"
   }
 ]

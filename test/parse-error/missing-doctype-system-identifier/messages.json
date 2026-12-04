@@ -2,6 +2,7 @@
   {
     "column": 22,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing system identifier in doctype",
     "line": 1,
     "name": "index.html:1:22-1:22",
@@ -21,7 +22,6 @@
     "ruleId": "missing-doctype-system-identifier",
     "source": "hast-util-from-html",
     "note": "Unexpected `>`. Expected identifier for `system` instead (suggested: `\"about:legacy-compat\"`)",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-doctype-system-identifier",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-doctype-system-identifier"
   }
 ]

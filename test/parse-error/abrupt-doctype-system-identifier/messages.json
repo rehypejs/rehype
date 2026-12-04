@@ -2,6 +2,7 @@
   {
     "column": 55,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected abruptly closed system identifier",
     "line": 1,
     "name": "index.html:1:55-1:55",
@@ -21,12 +22,12 @@
     "ruleId": "abrupt-doctype-system-identifier",
     "source": "hast-util-from-html",
     "note": "Unexpected `>`. Expected a closing `\"` or `'` after the identifier identifier",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-doctype-system-identifier",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-doctype-system-identifier"
   },
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected non-conforming doctype declaration",
     "line": 1,
     "name": "index.html:1:1-1:56",
@@ -45,7 +46,6 @@
     "reason": "Unexpected non-conforming doctype declaration",
     "ruleId": "non-conforming-doctype",
     "source": "hast-util-from-html",
-    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`",
-    "file": "index.html"
+    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`"
   }
 ]

@@ -1,12 +1,9 @@
-# [![rehype][logo]][unified]
+# [![rehype][file-logo]][github-unified]
 
-[![Build][build-badge]][build]
-[![Coverage][coverage-badge]][coverage]
-[![Downloads][downloads-badge]][downloads]
-[![Size][size-badge]][size]
-[![Sponsors][sponsors-badge]][collective]
-[![Backers][backers-badge]][collective]
-[![Chat][chat-badge]][chat]
+[![Build][badge-build-image]][badge-build-url]
+[![Coverage][badge-coverage-image]][badge-coverage-url]
+[![Downloads][badge-downloads-image]][badge-downloads-url]
+[![Size][badge-size-image]][badge-size-url]
 
 **rehype** is a tool that transforms HTML with plugins.
 These plugins can inspect and change the HTML.
@@ -21,10 +18,11 @@ We call those programs plugins.
 Plugins inspect and change trees.
 You can use the many existing plugins or you can make your own.
 
-* to learn HTML, see [MDN][] and [WHATWG HTML][html]
-* for more about us, see [`unifiedjs.com`][site]
-* for questions, see [support][]
-* to help, see [contribute][] or [sponsor][] below
+* to learn HTML, see [MDN][mdn-html] and [WHATWG HTML][whatwg-html]
+* for more about us, see [`unifiedjs.com`][unifiedjs]
+* for questions, see [support][health-support]
+* to help,
+  see [contribute][section-contribute] or [sponsor][section-sponsor] below
 
 ## Contents
 
@@ -139,20 +137,21 @@ function myRehypePluginToIncreaseHeadings() {
 </details>
 
 You can use rehype for many different things.
-**[unified][]** is the core project that transforms content with ASTs.
+**[unified][github-unified]**
+is the core project that transforms content with ASTs.
 **rehype** adds support for HTML to unified.
-**[hast][]** is the HTML AST that rehype uses.
+**[hast][github-hast]** is the HTML AST that rehype uses.
 
 This GitHub repository is a monorepo that contains the following packages:
 
-* [`rehype-parse`][rehype-parse]
+* [`rehype-parse`][file-rehype-parse]
   — plugin to take HTML as input and turn it into a syntax tree (hast)
-* [`rehype-stringify`][rehype-stringify]
+* [`rehype-stringify`][file-rehype-stringify]
   — plugin to take a syntax tree (hast) and turn it into HTML as output
-* [`rehype`][rehype-core]
+* [`rehype`][file-rehype-core]
   — `unified`, `rehype-parse`, and `rehype-stringify`, useful when input and
   output are HTML
-* [`rehype-cli`][rehype-cli]
+* [`rehype-cli`][file-rehype-cli]
   — CLI around `rehype` to inspect and format HTML in scripts
 
 ## When should I use this?
@@ -171,11 +170,11 @@ rehype plugins deal with HTML.
 You can choose from the many plugins that already exist.
 Here are three good ways to find plugins:
 
-* [`awesome-rehype`][awesome-rehype]
+* [`awesome-rehype`][github-awesome-rehype]
   — selection of the most awesome projects
-* [List of plugins][list-of-plugins]
+* [List of plugins][file-list-of-plugins]
   — list of all plugins
-* [`rehype-plugin` topic][topic]
+* [`rehype-plugin` topic][github-topic-rehype-plugin]
   — any tagged repo on GitHub
 
 Some plugins are maintained by us here in the `@rehypejs` organization while
@@ -188,7 +187,7 @@ rehype plugins too.
 
 The rehype organization and the unified collective as a whole is fully typed
 with [TypeScript][].
-Types for hast are available in [`@types/hast`][types-hast].
+Types for hast are available in [`@types/hast`][github-types-hast].
 
 ## Compatibility
 
@@ -201,29 +200,31 @@ This means we try to keep the current release line compatible with Node.js 16.
 
 ## Security
 
-As improper use of HTML can open you up to a [cross-site scripting (XSS)][xss]
-attacks, use of rehype can also be unsafe.
-Use [`rehype-sanitize`][rehype-sanitize] to make the tree safe.
+As improper use of HTML can open you up to a
+[cross-site scripting (XSS)][wikipedia-xss] attacks,
+use of rehype can also be unsafe.
+Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
 
 Use of rehype plugins could also open you up to other attacks.
 Carefully assess each plugin and the risks involved in using them.
 
-For info on how to submit a report, see our [security policy][security].
+For info on how to submit a report, see our [security policy][health-security].
 
 ## Contribute
 
-See [`contributing.md`][contributing] in [`rehypejs/.github`][health] for ways
-to get started.
-See [`support.md`][support] for ways to get help.
-Join us in [Discussions][chat] to chat with the community and contributors.
+See [`contributing.md`][health-contributing] in [`rehypejs/.github`][health] for
+ways to get started.
+See [`support.md`][health-support] for ways to get help.
+Join us in [Discussions][github-discussions] to chat with the community and
+contributors.
 
-This project has a [code of conduct][coc].
+This project has a [code of conduct][health-coc].
 By interacting with this repository, organization, or community you agree to
 abide by its terms.
 
 ## Sponsor
 
-Support this effort and give back by sponsoring on [OpenCollective][collective]!
+Support this effort and give back by sponsoring on [OpenCollective][]!
 
 <table>
 <tr valign="middle">
@@ -294,84 +295,78 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 ## License
 
-[MIT][license] © [Titus Wormer][author]
+[MIT][file-license] © [Titus Wormer][wooorm]
 
 <!-- Definitions -->
 
-[logo]: https://raw.githubusercontent.com/rehypejs/rehype/cb624bd/logo.svg?sanitize=true
+[badge-build-image]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
 
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
+[badge-build-url]: https://github.com/rehypejs/rehype/actions
 
-[build]: https://github.com/rehypejs/rehype/actions
+[badge-coverage-image]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
 
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
+[badge-coverage-url]: https://codecov.io/github/rehypejs/rehype
 
-[coverage]: https://codecov.io/github/rehypejs/rehype
+[badge-downloads-image]: https://img.shields.io/npm/dm/rehype.svg
 
-[downloads-badge]: https://img.shields.io/npm/dm/rehype.svg
+[badge-downloads-url]: https://www.npmjs.com/package/rehype
 
-[downloads]: https://www.npmjs.com/package/rehype
+[badge-size-image]: https://img.shields.io/bundlejs/size/rehype
 
-[size-badge]: https://img.shields.io/bundlejs/size/rehype
+[badge-size-url]: https://bundlejs.com/?q=rehype
 
-[size]: https://bundlejs.com/?q=rehype
+[file-license]: license
 
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+[file-list-of-plugins]: doc/plugins.md#list-of-plugins
 
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
+[file-logo]: https://raw.githubusercontent.com/rehypejs/rehype/cb624bd/logo.svg?sanitize=true
 
-[collective]: https://opencollective.com/unified
+[file-rehype-cli]: packages/rehype-cli/
 
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+[file-rehype-core]: packages/rehype/
 
-[chat]: https://github.com/rehypejs/rehype/discussions
+[file-rehype-parse]: packages/rehype-parse/
+
+[file-rehype-stringify]: packages/rehype-stringify/
+
+[github-awesome-rehype]: https://github.com/rehypejs/awesome-rehype
+
+[github-discussions]: https://github.com/rehypejs/rehype/discussions
+
+[github-hast]: https://github.com/syntax-tree/hast
+
+[github-rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+
+[github-topic-rehype-plugin]: https://github.com/topics/rehype-plugin
+
+[github-types-hast]: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/hast
+
+[github-unified]: https://github.com/unifiedjs/unified
 
 [health]: https://github.com/rehypejs/.github
 
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
+[health-coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
 
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+[health-contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
 
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
+[health-security]: https://github.com/rehypejs/.github/blob/main/security.md
 
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+[health-support]: https://github.com/rehypejs/.github/blob/main/support.md
 
-[license]: license
+[mdn-html]: https://developer.mozilla.org/docs/Web/HTML
 
-[author]: https://wooorm.com
+[opencollective]: https://opencollective.com/unified
 
-[unified]: https://github.com/unifiedjs/unified
+[section-contribute]: #contribute
 
-[types-hast]: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/hast
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
+[section-sponsor]: #sponsor
 
 [typescript]: https://www.typescriptlang.org
 
-[mdn]: https://developer.mozilla.org/docs/Web/HTML
+[unifiedjs]: https://unifiedjs.com
 
-[html]: https://html.spec.whatwg.org/multipage/
+[whatwg-html]: https://html.spec.whatwg.org/multipage/
 
-[site]: https://unifiedjs.com
+[wikipedia-xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
 
-[topic]: https://github.com/topics/rehype-plugin
-
-[hast]: https://github.com/syntax-tree/hast
-
-[awesome-rehype]: https://github.com/rehypejs/awesome-rehype
-
-[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
-
-[rehype-parse]: packages/rehype-parse/
-
-[rehype-stringify]: packages/rehype-stringify/
-
-[rehype-core]: packages/rehype/
-
-[rehype-cli]: packages/rehype-cli/
-
-[list-of-plugins]: doc/plugins.md#list-of-plugins
-
-[contribute]: #contribute
-
-[sponsor]: #sponsor
+[wooorm]: https://wooorm.com

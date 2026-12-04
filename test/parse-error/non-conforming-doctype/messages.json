@@ -2,6 +2,7 @@
   {
     "column": 10,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing doctype name",
     "line": 1,
     "name": "index.html:1:10-1:10",
@@ -21,12 +22,12 @@
     "ruleId": "missing-doctype-name",
     "source": "hast-util-from-html",
     "note": "Unexpected doctype end at `>`. Expected `html` instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-doctype-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-doctype-name"
   },
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected non-conforming doctype declaration",
     "line": 1,
     "name": "index.html:1:1-1:11",
@@ -45,7 +46,6 @@
     "reason": "Unexpected non-conforming doctype declaration",
     "ruleId": "non-conforming-doctype",
     "source": "hast-util-from-html",
-    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`",
-    "file": "index.html"
+    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`"
   }
 ]

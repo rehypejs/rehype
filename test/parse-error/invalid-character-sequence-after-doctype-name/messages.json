@@ -2,6 +2,7 @@
   {
     "column": 16,
     "fatal": false,
+    "file": "index.html",
     "message": "Invalid sequence after doctype name",
     "line": 1,
     "name": "index.html:1:16-1:16",
@@ -21,7 +22,6 @@
     "ruleId": "invalid-character-sequence-after-doctype-name",
     "source": "hast-util-from-html",
     "note": "Unexpected sequence at `b`. Expected `public` or `system`",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-invalid-character-sequence-after-doctype-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-invalid-character-sequence-after-doctype-name"
   }
 ]

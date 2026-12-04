@@ -2,6 +2,7 @@
   {
     "column": 11,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected too big numeric character reference",
     "line": 3,
     "name": "index.html:3:11-3:11",
@@ -21,12 +22,12 @@
     "ruleId": "character-reference-outside-unicode-range",
     "source": "hast-util-from-html",
     "note": "Unexpectedly high character reference. Expected character references to be at most hexadecimal 10ffff (or decimal 1114111)",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-character-reference-outside-unicode-range",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-character-reference-outside-unicode-range"
   },
   {
     "column": 11,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected too big numeric character reference",
     "line": 4,
     "name": "index.html:4:11-4:11",
@@ -46,7 +47,6 @@
     "ruleId": "character-reference-outside-unicode-range",
     "source": "hast-util-from-html",
     "note": "Unexpectedly high character reference. Expected character references to be at most hexadecimal 10ffff (or decimal 1114111)",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-character-reference-outside-unicode-range",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-character-reference-outside-unicode-range"
   }
 ]

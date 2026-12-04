@@ -2,6 +2,7 @@
   {
     "column": 9,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected character in attribute name",
     "line": 3,
     "name": "index.html:3:9-3:9",
@@ -21,12 +22,12 @@
     "ruleId": "unexpected-character-in-attribute-name",
     "source": "hast-util-from-html",
     "note": "Unexpected `<`. Expected whitespace, `/`, `>`, `=`, or probably an ASCII letter",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-character-in-attribute-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-character-in-attribute-name"
   },
   {
     "column": 16,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected character in attribute name",
     "line": 3,
     "name": "index.html:3:16-3:16",
@@ -46,12 +47,12 @@
     "ruleId": "unexpected-character-in-attribute-name",
     "source": "hast-util-from-html",
     "note": "Unexpected `'`. Expected whitespace, `/`, `>`, `=`, or probably an ASCII letter",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-character-in-attribute-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-character-in-attribute-name"
   },
   {
     "column": 20,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected character in attribute name",
     "line": 3,
     "name": "index.html:3:20-3:20",
@@ -71,7 +72,6 @@
     "ruleId": "unexpected-character-in-attribute-name",
     "source": "hast-util-from-html",
     "note": "Unexpected `'`. Expected whitespace, `/`, `>`, `=`, or probably an ASCII letter",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-character-in-attribute-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-character-in-attribute-name"
   }
 ]

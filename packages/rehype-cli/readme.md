@@ -1,13 +1,11 @@
 # rehype-cli
 
-[![Build][build-badge]][build]
-[![Coverage][coverage-badge]][coverage]
-[![Downloads][downloads-badge]][downloads]
-[![Sponsors][sponsors-badge]][collective]
-[![Backers][backers-badge]][collective]
-[![Chat][chat-badge]][chat]
+[![Build][badge-build-image]][badge-build-url]
+[![Coverage][badge-coverage-image]][badge-coverage-url]
+[![Downloads][badge-downloads-image]][badge-downloads-url]
 
-Command line interface to inspect and change HTML files with **[rehype][]**.
+Command line interface to inspect and change HTML files with
+**[rehype][github-rehype]**.
 
 ## Contents
 
@@ -30,7 +28,8 @@ This CLI is built around rehype, which is an ecosystem of plugins that work with
 HTML as structured data, specifically ASTs (abstract syntax trees).
 You can choose from the existing plugins or make your own.
 
-See [the monorepo readme][rehype] for info on what the rehype ecosystem is.
+See [the monorepo readme][github-rehype]
+for info on what the rehype ecosystem is.
 
 ## When should I use this?
 
@@ -38,12 +37,13 @@ You can use this package when you want to work with the HTML files in your
 project from the command line.
 `rehype-cli` has many options and you can combine it with many plugins, so it
 should be possible to do what you want.
-If not, you can always use [`rehype`][rehype-core] itself manually in a script.
+If not,
+you can always use [`rehype`][file-rehype-core] itself manually in a script.
 
 ## Install
 
-This package is [ESM only][esm].
-In Node.js (version 16+), install with [npm][]:
+This package is [ESM only][github-gist-esm].
+In Node.js (version 16+), install with [npm][npmjs-install]:
 
 ```sh
 npm install rehype-cli
@@ -51,7 +51,7 @@ npm install rehype-cli
 
 ## Use
 
-Format `index.html` with [`rehype-format`][rehype-format]:
+Format `index.html` with [`rehype-format`][github-rehype-format]:
 
 ```sh
 rehype index.html --use rehype-format --output
@@ -62,7 +62,7 @@ rehype index.html --use rehype-format --output
 The interface of `rehype-cli` is explained as follows on its help page
 (`rehype --help`):
 
-```txt
+```text
 Usage: rehype [options] [path | glob ...]
 
   CLI to process HTML with rehype
@@ -108,17 +108,18 @@ Examples:
   $ rehype . -o
 ```
 
-More info on all these options is available at [`unified-args`][unified-args],
-which does the work.
+More info on all these options is available at
+[`unified-args`][github-unified-args], which does the work.
 `rehype-cli` is `unified-args` preconfigured to:
 
 * load `rehype-` plugins
 * search for HTML extensions (`.html`, `.htm`, `.xht`, `.xhtml`)
-* ignore paths found in [`.rehypeignore` files][ignore-file]
+* ignore paths found in
+  [`.rehypeignore` files][github-unified-engine-ignore-files]
 * load configuration from
-  [`.rehyperc`, `.rehyperc.js`, etc files][config-file]
+  [`.rehyperc`, `.rehyperc.js`, etc files][github-unified-engine-config-files]
 * use configuration from
-  [`rehype` fields in `package.json` files][config-file]
+  [`rehype` fields in `package.json` files][github-unified-engine-config-files]
 
 ## Compatibility
 
@@ -133,27 +134,28 @@ compatible with Node.js 16.
 ## Security
 
 As **rehype** works on HTML, and improper use of HTML can open you up to a
-[cross-site scripting (XSS)][xss] attack, use of rehype can also be unsafe.
-Use [`rehype-sanitize`][rehype-sanitize] to make the tree safe.
+[cross-site scripting (XSS)][wikipedia-xss] attack,
+use of rehype can also be unsafe.
+Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
 
 Use of rehype plugins could also open you up to other attacks.
 Carefully assess each plugin and the risks involved in using them.
 
-For info on how to submit a report, see our [security policy][security].
+For info on how to submit a report, see our [security policy][health-security].
 
 ## Contribute
 
-See [`contributing.md`][contributing] in [`rehypejs/.github`][health] for ways
-to get started.
-See [`support.md`][support] for ways to get help.
+See [`contributing.md`][health-contributing] in [`rehypejs/.github`][health] for
+ways to get started.
+See [`support.md`][health-support] for ways to get help.
 
-This project has a [code of conduct][coc].
+This project has a [code of conduct][health-coc].
 By interacting with this repository, organization, or community you agree to
 abide by its terms.
 
 ## Sponsor
 
-Support this effort and give back by sponsoring on [OpenCollective][collective]!
+Support this effort and give back by sponsoring on [OpenCollective][]!
 
 <table>
 <tr valign="middle">
@@ -224,62 +226,54 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 ## License
 
-[MIT][license] © [Titus Wormer][author]
+[MIT][file-license] © [Titus Wormer][wooorm]
 
 <!-- Definitions -->
 
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
+[badge-build-image]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
 
-[build]: https://github.com/rehypejs/rehype/actions
+[badge-build-url]: https://github.com/rehypejs/rehype/actions
 
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
+[badge-coverage-image]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
 
-[coverage]: https://codecov.io/github/rehypejs/rehype
+[badge-coverage-url]: https://codecov.io/github/rehypejs/rehype
 
-[downloads-badge]: https://img.shields.io/npm/dm/rehype-cli.svg
+[badge-downloads-image]: https://img.shields.io/npm/dm/rehype-cli.svg
 
-[downloads]: https://www.npmjs.com/package/rehype-cli
+[badge-downloads-url]: https://www.npmjs.com/package/rehype-cli
 
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+[file-license]: https://github.com/rehypejs/rehype/blob/main/license
 
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
+[file-rehype-core]: ../rehype/
 
-[collective]: https://opencollective.com/unified
+[github-gist-esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
 
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+[github-rehype]: https://github.com/rehypejs/rehype
 
-[chat]: https://github.com/rehypejs/rehype/discussions
+[github-rehype-format]: https://github.com/rehypejs/rehype-format
+
+[github-rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+
+[github-unified-args]: https://github.com/unifiedjs/unified-args#cli
+
+[github-unified-engine-config-files]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#config-files
+
+[github-unified-engine-ignore-files]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#ignore-files
 
 [health]: https://github.com/rehypejs/.github
 
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
+[health-coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
 
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+[health-contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
 
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
+[health-security]: https://github.com/rehypejs/.github/blob/main/security.md
 
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+[health-support]: https://github.com/rehypejs/.github/blob/main/support.md
 
-[license]: https://github.com/rehypejs/rehype/blob/main/license
+[npmjs-install]: https://docs.npmjs.com/cli/install
 
-[author]: https://wooorm.com
+[opencollective]: https://opencollective.com/unified
 
-[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
+[wikipedia-xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
 
-[npm]: https://docs.npmjs.com/cli/install
-
-[rehype]: https://github.com/rehypejs/rehype
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
-
-[rehype-core]: ../rehype/
-
-[rehype-format]: https://github.com/rehypejs/rehype-format
-
-[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
-
-[config-file]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#config-files
-
-[ignore-file]: https://github.com/unifiedjs/unified-engine/blob/main/readme.md#ignore-files
-
-[unified-args]: https://github.com/unifiedjs/unified-args#cli
+[wooorm]: https://wooorm.com

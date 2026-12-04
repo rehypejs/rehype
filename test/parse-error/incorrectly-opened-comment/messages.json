@@ -2,6 +2,7 @@
   {
     "column": 3,
     "fatal": false,
+    "file": "index.html",
     "message": "Incorrectly opened comment",
     "line": 3,
     "name": "index.html:3:3-3:3",
@@ -21,12 +22,12 @@
     "ruleId": "incorrectly-opened-comment",
     "source": "hast-util-from-html",
     "note": "Unexpected `f`. Expected `<!--` to open the comment",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-incorrectly-opened-comment",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-incorrectly-opened-comment"
   },
   {
     "column": 3,
     "fatal": false,
+    "file": "index.html",
     "message": "Incorrectly opened comment",
     "line": 4,
     "name": "index.html:4:3-4:3",
@@ -46,7 +47,6 @@
     "ruleId": "incorrectly-opened-comment",
     "source": "hast-util-from-html",
     "note": "Unexpected `-`. Expected `<!--` to open the comment",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-incorrectly-opened-comment",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-incorrectly-opened-comment"
   }
 ]

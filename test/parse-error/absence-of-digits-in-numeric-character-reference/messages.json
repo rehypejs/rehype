@@ -2,6 +2,7 @@
   {
     "column": 3,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected non-digit at start of numeric character reference",
     "line": 3,
     "name": "index.html:3:3-3:3",
@@ -21,12 +22,12 @@
     "ruleId": "absence-of-digits-in-numeric-character-reference",
     "source": "hast-util-from-html",
     "note": "Unexpected `a`. Expected `[0-9]` for decimal references or `[0-9a-fA-F]` for hexadecimal references",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-absence-of-digits-in-numeric-character-reference",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-absence-of-digits-in-numeric-character-reference"
   },
   {
     "column": 4,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected non-digit at start of numeric character reference",
     "line": 4,
     "name": "index.html:4:4-4:4",
@@ -46,7 +47,6 @@
     "ruleId": "absence-of-digits-in-numeric-character-reference",
     "source": "hast-util-from-html",
     "note": "Unexpected `g`. Expected `[0-9]` for decimal references or `[0-9a-fA-F]` for hexadecimal references",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-absence-of-digits-in-numeric-character-reference",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-absence-of-digits-in-numeric-character-reference"
   }
 ]

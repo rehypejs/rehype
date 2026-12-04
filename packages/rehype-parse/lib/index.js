@@ -44,6 +44,8 @@ export default function rehypeParse(options) {
   self.parser = parser
 
   /**
+   * Parse a document.
+   *
    * @param {string} document
    *   Document.
    * @param {VFile} file

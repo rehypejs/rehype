@@ -2,6 +2,7 @@
   {
     "column": 9,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected CDATA section in HTML",
     "line": 3,
     "name": "index.html:3:9-3:9",
@@ -21,7 +22,6 @@
     "ruleId": "cdata-in-html-content",
     "source": "hast-util-from-html",
     "note": "Unexpected `<![CDATA[` in HTML. Remove it, use a comment, or encode special characters instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-cdata-in-html-content",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-cdata-in-html-content"
   }
 ]

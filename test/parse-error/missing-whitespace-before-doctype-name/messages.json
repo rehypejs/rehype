@@ -2,6 +2,7 @@
   {
     "column": 10,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing whitespace before doctype name",
     "line": 1,
     "name": "index.html:1:10-1:10",
@@ -21,7 +22,6 @@
     "ruleId": "missing-whitespace-before-doctype-name",
     "source": "hast-util-from-html",
     "note": "Unexpected `h`. Expected ASCII whitespace instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-whitespace-before-doctype-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-whitespace-before-doctype-name"
   }
 ]

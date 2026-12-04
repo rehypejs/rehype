@@ -17,18 +17,18 @@
     "packages/rehype-cli"
   ],
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "c8": "^10.0.0",
+    "@types/node": "^26.0.0",
+    "c8": "^12.0.0",
     "hast-util-assert": "^4.0.0",
     "prettier": "^3.0.0",
     "remark-cli": "^12.0.0",
-    "remark-preset-wooorm": "^10.0.0",
+    "remark-preset-wooorm": "^11.0.0",
     "type-coverage": "^2.0.0",
-    "typescript": "^5.0.0",
+    "typescript": "^6.0.0",
     "unified": "^11.0.0",
     "unist-util-remove-position": "^5.0.0",
     "vfile": "^6.0.0",
-    "xo": "^0.59.0"
+    "xo": "^5.0.0"
   },
   "scripts": {
     "build": "tsc --build --clean && tsc --build && type-coverage",
@@ -59,33 +59,5 @@
     "detail": true,
     "ignoreCatch": true,
     "strict": true
-  },
-  "xo": {
-    "overrides": [
-      {
-        "files": [
-          "test/**/*.js"
-        ],
-        "rules": {
-          "no-await-in-loop": "off"
-        }
-      },
-      {
-        "files": [
-          "**/*.ts"
-        ],
-        "rules": {
-          "@typescript-eslint/ban-types": "off",
-          "@typescript-eslint/consistent-type-definitions": "off",
-          "@typescript-eslint/triple-slash-reference": "off"
-        }
-      }
-    ],
-    "prettier": true,
-    "rules": {
-      "unicorn/no-this-assignment": "off",
-      "unicorn/prefer-code-point": "off",
-      "unicorn/prefer-string-replace-all": "off"
-    }
   }
 }
