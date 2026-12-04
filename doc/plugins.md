@@ -109,6 +109,8 @@ The list of plugins:
   — render math as MathML with [Temml](https://temml.org/)
 * [`rehype-merge-cells`](https://github.com/renbaoshuo/rehype-merge-cells)
   — Merge adjacent table cells with same content.
+* [`rehype-mermaid-a11y`](https://github.com/edstuurman/rehype-mermaid-a11y)
+  — add ARIA accessibility attributes and zoom support to Mermaid SVGs
 * [`rehype-mermaidjs`](https://github.com/remcohaszing/rehype-mermaidjs)
   — render mermaid diagrams
 * [`rehype-meta`](https://github.com/rehypejs/rehype-meta)
@@ -222,6 +224,8 @@ The list of plugins:
   [`starry-night`](https://github.com/wooorm/starry-night)
 * [`rehype-svgo`](https://github.com/TomerAberbach/rehype-svgo)
   — optimize inline SVGs using [SVGO](https://github.com/svg/svgo)
+* [`rehype-tech-tooltips`](https://github.com/edstuurman/rehype-tech-tooltips)
+  — wrap technical acronyms in semantic `<abbr>` tooltip elements
 * [`rehype-template`](https://github.com/nzt/rehype-template)
   — wrap content with template literal
 * [`rehype-toc`](https://github.com/JS-DevTools/rehype-toc)
