@@ -2,6 +2,7 @@
   {
     "column": 27,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected abruptly closed public identifier",
     "line": 1,
     "name": "index.html:1:27-1:27",
@@ -21,12 +22,12 @@
     "ruleId": "abrupt-doctype-public-identifier",
     "source": "hast-util-from-html",
     "note": "Unexpected `>`. Expected a closing `\"` or `'` after the public identifier",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-doctype-public-identifier",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-abrupt-doctype-public-identifier"
   },
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected non-conforming doctype declaration",
     "line": 1,
     "name": "index.html:1:1-1:28",
@@ -45,7 +46,6 @@
     "reason": "Unexpected non-conforming doctype declaration",
     "ruleId": "non-conforming-doctype",
     "source": "hast-util-from-html",
-    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`",
-    "file": "index.html"
+    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`"
   }
 ]

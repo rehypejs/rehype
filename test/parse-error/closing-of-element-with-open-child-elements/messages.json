@@ -2,6 +2,7 @@
   {
     "column": 19,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected closing tag with open child elements",
     "line": 3,
     "name": "index.html:3:19-3:30",
@@ -20,7 +21,6 @@
     "reason": "Unexpected closing tag with open child elements",
     "ruleId": "closing-of-element-with-open-child-elements",
     "source": "hast-util-from-html",
-    "note": "Unexpectedly closing tag. Expected other tags to be closed first",
-    "file": "index.html"
+    "note": "Unexpectedly closing tag. Expected other tags to be closed first"
   }
 ]

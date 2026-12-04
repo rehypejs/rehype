@@ -2,6 +2,7 @@
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected end of file in element that can only contain text",
     "line": 4,
     "name": "index.html:4:1-4:1",
@@ -20,7 +21,6 @@
     "reason": "Unexpected end of file in element that can only contain text",
     "ruleId": "eof-in-element-that-can-contain-only-text",
     "source": "hast-util-from-html",
-    "note": "Unexpected end of file. Expected text or a closing tag",
-    "file": "index.html"
+    "note": "Unexpected end of file. Expected text or a closing tag"
   }
 ]

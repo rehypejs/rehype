@@ -2,6 +2,7 @@
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected trailing slash on start tag of non-void element",
     "line": 2,
     "name": "index.html:2:1-2:9",
@@ -21,7 +22,6 @@
     "ruleId": "non-void-html-element-start-tag-with-trailing-solidus",
     "source": "hast-util-from-html",
     "note": "Unexpected `/`. Expected `>` instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-non-void-html-element-start-tag-with-trailing-solidus",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-non-void-html-element-start-tag-with-trailing-solidus"
   }
 ]

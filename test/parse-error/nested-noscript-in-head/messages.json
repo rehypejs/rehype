@@ -2,6 +2,7 @@
   {
     "column": 3,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected nested `<noscript>` in `<head>`",
     "line": 5,
     "name": "index.html:5:3-5:13",
@@ -20,12 +21,12 @@
     "reason": "Unexpected nested `<noscript>` in `<head>`",
     "ruleId": "nested-noscript-in-head",
     "source": "hast-util-from-html",
-    "note": "Unexpected `<noscript>`. Expected a closing tag or a meta element",
-    "file": "index.html"
+    "note": "Unexpected `<noscript>`. Expected a closing tag or a meta element"
   },
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected unopened end tag",
     "line": 6,
     "name": "index.html:6:1-6:12",
@@ -44,7 +45,6 @@
     "reason": "Unexpected unopened end tag",
     "ruleId": "end-tag-without-matching-open-element",
     "source": "hast-util-from-html",
-    "note": "Unexpected end tag. Expected no end tag or another end tag",
-    "file": "index.html"
+    "note": "Unexpected end tag. Expected no end tag or another end tag"
   }
 ]

@@ -2,6 +2,7 @@
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected control character",
     "line": 4,
     "name": "index.html:4:1-4:1",
@@ -21,7 +22,6 @@
     "ruleId": "control-character-in-input-stream",
     "source": "hast-util-from-html",
     "note": "Unexpected control character `0x7F`. Expected a non-control code point, 0x00, or ASCII whitespace",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-control-character-in-input-stream",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-control-character-in-input-stream"
   }
 ]

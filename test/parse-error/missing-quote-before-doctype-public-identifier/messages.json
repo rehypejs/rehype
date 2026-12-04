@@ -2,6 +2,7 @@
   {
     "column": 23,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing quote before public identifier in doctype",
     "line": 1,
     "name": "index.html:1:23-1:23",
@@ -21,7 +22,6 @@
     "ruleId": "missing-quote-before-doctype-public-identifier",
     "source": "hast-util-from-html",
     "note": "Unexpected `b`. Expected `\"` or `'` instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-quote-before-doctype-public-identifier",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-quote-before-doctype-public-identifier"
   }
 ]

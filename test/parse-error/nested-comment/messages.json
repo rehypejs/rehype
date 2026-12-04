@@ -2,6 +2,7 @@
   {
     "column": 10,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected nested comment",
     "line": 3,
     "name": "index.html:3:10-3:10",
@@ -21,7 +22,6 @@
     "ruleId": "nested-comment",
     "source": "hast-util-from-html",
     "note": "Unexpected `<!--`. Expected `-->`",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-nested-comment",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-nested-comment"
   }
 ]

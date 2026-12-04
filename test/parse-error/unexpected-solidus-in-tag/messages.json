@@ -2,6 +2,7 @@
   {
     "column": 8,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected slash in tag",
     "line": 2,
     "name": "index.html:2:8-2:8",
@@ -21,7 +22,6 @@
     "ruleId": "unexpected-solidus-in-tag",
     "source": "hast-util-from-html",
     "note": "Unexpected `/`. Expected it followed by `>` or in a quoted attribute value",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-solidus-in-tag",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unexpected-solidus-in-tag"
   }
 ]

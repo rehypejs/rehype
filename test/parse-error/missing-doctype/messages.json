@@ -2,6 +2,7 @@
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing doctype before other content",
     "line": 1,
     "name": "index.html:1:1-1:1",
@@ -20,7 +21,6 @@
     "reason": "Missing doctype before other content",
     "ruleId": "missing-doctype",
     "source": "hast-util-from-html",
-    "note": "Expected a `<!doctype html>` before anything else",
-    "file": "index.html"
+    "note": "Expected a `<!doctype html>` before anything else"
   }
 ]

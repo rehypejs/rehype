@@ -2,6 +2,7 @@
   {
     "column": 7,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected unknown named character reference",
     "line": 3,
     "name": "index.html:3:7-3:7",
@@ -21,7 +22,6 @@
     "ruleId": "unknown-named-character-reference",
     "source": "hast-util-from-html",
     "note": "Unexpected character reference. Expected known named character references",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unknown-named-character-reference",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-unknown-named-character-reference"
   }
 ]

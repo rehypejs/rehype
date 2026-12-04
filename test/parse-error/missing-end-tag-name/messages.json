@@ -2,6 +2,7 @@
   {
     "column": 3,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing name in end tag",
     "line": 3,
     "name": "index.html:3:3-3:3",
@@ -21,7 +22,6 @@
     "ruleId": "missing-end-tag-name",
     "source": "hast-util-from-html",
     "note": "Unexpected `>`. Expected an ASCII letter instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-end-tag-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-end-tag-name"
   }
 ]

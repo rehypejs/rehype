@@ -2,6 +2,7 @@
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected end of file in doctype",
     "line": 2,
     "name": "index.html:2:1-2:1",
@@ -21,12 +22,12 @@
     "ruleId": "eof-in-doctype",
     "source": "hast-util-from-html",
     "note": "Unexpected end of file. Expected a valid doctype (such as `<!doctype html>`)",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-eof-in-doctype",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-eof-in-doctype"
   },
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected non-conforming doctype declaration",
     "line": 1,
     "name": "index.html:1:1-2:2",
@@ -45,7 +46,6 @@
     "reason": "Unexpected non-conforming doctype declaration",
     "ruleId": "non-conforming-doctype",
     "source": "hast-util-from-html",
-    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`",
-    "file": "index.html"
+    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`"
   }
 ]

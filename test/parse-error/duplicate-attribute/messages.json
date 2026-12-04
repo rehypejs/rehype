@@ -2,6 +2,7 @@
   {
     "column": 15,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected duplicate attribute",
     "line": 2,
     "name": "index.html:2:15-2:15",
@@ -21,7 +22,6 @@
     "ruleId": "duplicate-attribute",
     "source": "hast-util-from-html",
     "note": "Unexpectedly double attribute. Expected attributes to occur only once",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-duplicate-attribute",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-duplicate-attribute"
   }
 ]

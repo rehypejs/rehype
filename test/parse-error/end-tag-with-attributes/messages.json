@@ -2,6 +2,7 @@
   {
     "column": 45,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected attribute on closing tag",
     "line": 2,
     "name": "index.html:2:45-2:45",
@@ -21,7 +22,6 @@
     "ruleId": "end-tag-with-attributes",
     "source": "hast-util-from-html",
     "note": "Unexpected attribute. Expected `>` instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-end-tag-with-attributes",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-end-tag-with-attributes"
   }
 ]

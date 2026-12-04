@@ -2,6 +2,7 @@
   {
     "column": 2,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected end of file",
     "line": 3,
     "name": "index.html:3:2-3:2",
@@ -21,7 +22,6 @@
     "ruleId": "eof-before-tag-name",
     "source": "hast-util-from-html",
     "note": "Unexpected end of file. Expected tag name instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-eof-before-tag-name",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-eof-before-tag-name"
   }
 ]

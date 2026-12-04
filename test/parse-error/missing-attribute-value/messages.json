@@ -2,6 +2,7 @@
   {
     "column": 11,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing attribute value",
     "line": 2,
     "name": "index.html:2:11-2:11",
@@ -21,7 +22,6 @@
     "ruleId": "missing-attribute-value",
     "source": "hast-util-from-html",
     "note": "Unexpected `=`. Expected an attribute value or no `=` instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-attribute-value",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-attribute-value"
   }
 ]

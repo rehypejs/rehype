@@ -2,6 +2,7 @@
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected unopened end tag",
     "line": 3,
     "name": "index.html:3:1-3:12",
@@ -20,7 +21,6 @@
     "reason": "Unexpected unopened end tag",
     "ruleId": "end-tag-without-matching-open-element",
     "source": "hast-util-from-html",
-    "note": "Unexpected end tag. Expected no end tag or another end tag",
-    "file": "index.html"
+    "note": "Unexpected end tag. Expected no end tag or another end tag"
   }
 ]

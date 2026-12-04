@@ -2,6 +2,7 @@
   {
     "column": 28,
     "fatal": false,
+    "file": "index.html",
     "message": "Missing whitespace between public and system identifiers in doctype",
     "line": 1,
     "name": "index.html:1:28-1:28",
@@ -21,12 +22,12 @@
     "ruleId": "missing-whitespace-between-doctype-public-and-system-identifiers",
     "source": "hast-util-from-html",
     "note": "Unexpected `\"`. Expected ASCII whitespace instead",
-    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-whitespace-between-doctype-public-and-system-identifiers",
-    "file": "index.html"
+    "url": "https://html.spec.whatwg.org/multipage/parsing.html#parse-error-missing-whitespace-between-doctype-public-and-system-identifiers"
   },
   {
     "column": 1,
     "fatal": false,
+    "file": "index.html",
     "message": "Unexpected non-conforming doctype declaration",
     "line": 1,
     "name": "index.html:1:1-1:34",
@@ -45,7 +46,6 @@
     "reason": "Unexpected non-conforming doctype declaration",
     "ruleId": "non-conforming-doctype",
     "source": "hast-util-from-html",
-    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`",
-    "file": "index.html"
+    "note": "Expected `<!doctype html>` or `<!doctype html system \"about:legacy-compat\">`"
   }
 ]
