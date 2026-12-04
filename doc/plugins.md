@@ -230,8 +230,6 @@ The list of plugins:
   — truncate HTML while preserving its structure
 * [`rehype-tsquare`](https://github.com/tsquare-js/markdown/tree/main/packages/rehype-tsquare)
   — turn `tsquare` code blocks into UI wireframe images
-* [`rehype-twemojify`](https://github.com/cliid/rehype-twemojify)
-  — turn emoji shortcodes into twemoji
 * [`rehype-twoslash`](https://github.com/rehypejs/rehype-twoslash)
   — process JavaScript and TypeScript code with `twoslash` and highlight it
   with `starry-night`
