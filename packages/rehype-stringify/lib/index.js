@@ -7,7 +7,12 @@
 import {toHtml} from 'hast-util-to-html'
 
 /**
- * Plugin to add support for serializing as HTML.
+ * Plugin to add support for serializing to HTML.
+ *
+ * > 👉 **Note**: this is not an XML serializer.
+ * > It supports SVG as embedded in HTML.
+ * > It does not support the features available in XML.
+ * > Use `xast-util-to-xml` to serialize XML.
  *
  * @this {Processor<undefined, undefined, undefined, Root, string>}
  *   Processor instance.

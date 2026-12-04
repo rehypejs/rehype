@@ -7,16 +7,17 @@
 
 /**
  * @typedef {Omit<FromHtmlOptions, 'onerror'> & RehypeParseFields} Options
- *   Configuration.
+ *   Configuration for `rehypeParse`.
  *
+ *   Includes the options of `hast-util-from-html` except for `onerror`.
+ */
+
+/**
  * @typedef RehypeParseFields
- *   Extra fields.
+ *   Configuration for `rehypeParse` that is not in `hast-util-from-html`.
  * @property {boolean | null | undefined} [emitParseErrors=false]
- *   Whether to emit parse errors while parsing (default: `false`).
- *
- *   > 👉 **Note**: parse errors are currently being added to HTML.
- *   > Not all errors emitted by parse5 (or us) are specced yet.
- *   > Some documentation may still be missing.
+ *   Whether to emit parse errors while parsing (default: `false`);
+ *   not all errors emitted by parse5 (or us) are in the HTML standard.
  */
 
 import {fromHtml} from 'hast-util-from-html'
@@ -28,7 +29,7 @@ import {fromHtml} from 'hast-util-from-html'
  * > It supports SVG as embedded in HTML.
  * > It does not support the features available in XML.
  * > Passing SVG files might break but fragments of modern SVG should be fine.
- * > Use [`xast-util-from-xml`][xast-util-from-xml] to parse XML.
+ * > Use `xast-util-from-xml` to parse XML.
  *
  * @this {Processor<Root>}
  *   Processor instance.

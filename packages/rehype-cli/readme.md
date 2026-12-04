@@ -24,8 +24,9 @@ Command line interface to inspect and change HTML files with
 
 This package is a command line interface (CLI) that you can use in your terminal
 or in npm scripts and the like to inspect and change HTML files.
-This CLI is built around rehype, which is an ecosystem of plugins that work with
-HTML as structured data, specifically ASTs (abstract syntax trees).
+This CLI is built around rehype,
+which is an ecosystem of plugins that work with HTML as structured data,
+specifically ASTs (abstract syntax trees).
 You can choose from the existing plugins or make your own.
 
 See [the monorepo readme][github-rehype]
@@ -35,15 +36,16 @@ for info on what the rehype ecosystem is.
 
 You can use this package when you want to work with the HTML files in your
 project from the command line.
-`rehype-cli` has many options and you can combine it with many plugins, so it
-should be possible to do what you want.
+`rehype-cli` has many options and you can combine it with many plugins,
+so it should be possible to do what you want.
 If not,
 you can always use [`rehype`][file-rehype-core] itself manually in a script.
 
 ## Install
 
 This package is [ESM only][github-gist-esm].
-In Node.js (version 16+), install with [npm][npmjs-install]:
+In Node.js (version 16+),
+install with [npm][npmjs-install]:
 
 ```sh
 npm install rehype-cli
@@ -109,7 +111,8 @@ Examples:
 ```
 
 More info on all these options is available at
-[`unified-args`][github-unified-args], which does the work.
+[`unified-args`][github-unified-args],
+which does the work.
 `rehype-cli` is `unified-args` preconfigured to:
 
 * load `rehype-` plugins
@@ -126,14 +129,16 @@ More info on all these options is available at
 Projects maintained by the unified collective are compatible with maintained
 versions of Node.js.
 
-When we cut a new major release, we drop support for unmaintained versions of
-Node.
-This means we try to keep the current release line, `rehype-cli@^12`,
+When we cut a new major release,
+we drop support for unmaintained versions of Node.
+This means we try to keep the current release line,
+`rehype-cli@12`,
 compatible with Node.js 16.
 
 ## Security
 
-As **rehype** works on HTML, and improper use of HTML can open you up to a
+As **rehype** works on HTML,
+and improper use of HTML can open you up to a
 [cross-site scripting (XSS)][wikipedia-xss] attack,
 use of rehype can also be unsafe.
 Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
@@ -141,17 +146,22 @@ Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
 Use of rehype plugins could also open you up to other attacks.
 Carefully assess each plugin and the risks involved in using them.
 
-For info on how to submit a report, see our [security policy][health-security].
+For info on how to submit a report,
+see our [security policy][health-security].
 
 ## Contribute
 
-See [`contributing.md`][health-contributing] in [`rehypejs/.github`][health] for
-ways to get started.
+See
+[`contributing.md`][health-contributing]
+in
+[`rehypejs/.github`][health]
+for ways to get started.
 See [`support.md`][health-support] for ways to get help.
 
 This project has a [code of conduct][health-coc].
-By interacting with this repository, organization, or community you agree to
-abide by its terms.
+By interacting with this repository,
+organization,
+or community you agree to abide by its terms.
 
 ## Sponsor
 

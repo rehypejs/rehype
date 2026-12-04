@@ -24,7 +24,6 @@
   * [Example: parse errors](#example-parse-errors)
 * [Syntax](#syntax)
 * [Syntax tree](#syntax-tree)
-* [Types](#types)
 * [Compatibility](#compatibility)
 * [Security](#security)
 * [Contribute](#contribute)
@@ -44,33 +43,32 @@ for info on what the rehype ecosystem is.
 ## When should I use this?
 
 This plugin adds support to unified for parsing HTML.
-If you also need to serialize HTML, you can alternatively use
-[`rehype`][file-rehype-core], which combines unified, this plugin, and
-[`rehype-stringify`][file-rehype-stringify].
+If you also need to serialize HTML,
+you can alternatively use [`rehype`][file-rehype-core],
+which combines unified,
+this plugin,
+and [`rehype-stringify`][file-rehype-stringify].
 
-When you are in a browser, trust your content, don’t need positional info, and
-value a smaller bundle size, you can use
-[`rehype-dom-parse`][github-rehype-dom-parse] instead.
+When you are in a browser,
+trust your content,
+don’t need positional info,
+and value a smaller bundle size,
+you can use [`rehype-dom-parse`][github-rehype-dom-parse] instead.
 
-If you don’t use plugins and want to access the syntax tree, you can directly
-use [`hast-util-from-html`][github-hast-util-from-html], which is used inside
-this plugin.
+If you don’t use plugins and want to access the syntax tree,
+you can directly use [`hast-util-from-html`][github-hast-util-from-html],
+which is used inside this plugin.
 rehype focusses on making it easier to transform content by abstracting such
 internals away.
 
 ## Install
 
 This package is [ESM only][github-gist-esm].
-In Node.js (version 16+), install with [npm][npmjs-install]:
+In Node.js (version 16+),
+install with [npm][npmjs-install]:
 
 ```sh
 npm install rehype-parse
-```
-
-In Deno with [`esm.sh`][esmsh]:
-
-```js
-import rehypeParse from 'https://esm.sh/rehype-parse@9'
 ```
 
 In browsers with [`esm.sh`][esmsh]:
@@ -110,10 +108,21 @@ console.log(String(file))
 
 This package exports no identifiers.
 The default export is [`rehypeParse`][api-rehype-parse].
+It exports the additional [TypeScript][] types
+[`ErrorCode`][api-error-code],
+[`ErrorSeverity`][api-error-severity],
+and
+[`Options`][api-options].
 
 ### `unified().use(rehypeParse[, options])`
 
 Plugin to add support for parsing from HTML.
+
+> 👉 **Note**: this is not an XML parser.
+> It supports SVG as embedded in HTML.
+> It does not support the features available in XML.
+> Passing SVG files might break but fragments of modern SVG should be fine.
+> Use [`xast-util-from-xml`][github-xast-util-from-xml] to parse XML.
 
 ###### Parameters
 
@@ -128,8 +137,8 @@ Nothing (`undefined`).
 
 Known names of [parse errors][whatwg-html-parse-errors] (TypeScript type).
 
-For a bit more info on each error, see
-[`hast-util-from-html`][github-hast-util-from-html-errors].
+For a bit more info on each error,
+see [`hast-util-from-html`][github-hast-util-from-html-errors].
 
 ###### Type
 
@@ -216,28 +225,23 @@ type ErrorSeverity = boolean | 0 | 1 | 2
 
 ### `Options`
 
-Configuration (TypeScript type).
-
-> 👉 **Note**: this is not an XML parser.
-> It supports SVG as embedded in HTML.
-> It does not support the features available in XML.
-> Passing SVG files might break but fragments of modern SVG should be fine.
-> Use [`xast-util-from-xml`][github-xast-util-from-xml] to parse XML.
+Configuration for [`rehypeParse`][api-rehype-parse] (TypeScript type).
 
 ###### Fields
 
-* `fragment` (`boolean`, default: `false`)
-  — whether to parse as a fragment; by default unopened `html`, `head`, and
-  `body` elements are opened
 * `emitParseErrors` (`boolean`, default: `false`)
-  — whether to emit [parse errors][whatwg-html-parse-errors] while parsing
+  — whether to emit [parse errors][whatwg-html-parse-errors] while parsing;
+  not all errors emitted by parse5 (or us) are in the HTML standard
+* `fragment` (`boolean`, default: `false`)
+  — whether to parse as a fragment;
+  by default unopened `html`, `head`, and `body` elements are opened
 * `space` (`'html'` or `'svg'`, default: `'html'`)
   — which space the document is in
 * `verbose` (`boolean`, default: `false`)
   — add extra positional info about attributes, start tags, and end tags
 * [`[key in ErrorCode]`][api-error-code]
-  ([`ErrorSeverity`][api-error-severity], default: `1` if
-  `options.emitParseErrors`, otherwise `0`)
+  ([`ErrorSeverity`][api-error-severity],
+  default: `1` if `emitParseErrors`, otherwise `0`)
   — configure specific [parse errors][whatwg-html-parse-errors]
 
 ## Examples
@@ -283,7 +287,8 @@ console.log(
 <html><head><title>Hi!</title></head><body><h1>Hello!</h1></body></html>
 ```
 
-> 👉 **Note**: observe that when a whole document is expected (second example),
+> 👉 **Note**: observe that when a whole document is expected
+> (second example),
 > missing elements are opened and closed.
 
 ### Example: whitespace around and inside `<html>`
@@ -323,16 +328,19 @@ console.log(
 </body></html>
 ```
 
-> 👉 **Note**: observe that the line ending before `<html>` is ignored, the line
-> ending and two spaces before `<head>` is moved inside it, and the line ending
-> after `</body>` is moved before it.
+> 👉 **Note**: observe that the line ending before `<html>` is ignored,
+> the line ending and two spaces before `<head>` is moved inside it,
+> and the line ending after `</body>` is moved before it.
 
-This behavior is described by the HTML standard (see the section 13.2.6.4.1
-“The ‘initial’ insertion mode” and adjacent states) which rehype follows.
+This behavior is described by the HTML standard
+(see the section 13.2.6.4.1 “The ‘initial’ insertion mode” and adjacent
+states),
+which rehype follows.
 
-The changes to this meaningless whitespace should not matter, except when
-formatting markup, in which case [`rehype-format`][github-rehype-format] can be
-used to improve the source code.
+The changes to this meaningless whitespace should not matter,
+except when formatting markup,
+in which case [`rehype-format`][github-rehype-format] can be used to improve
+the source code.
 
 ### Example: parse errors
 
@@ -370,42 +378,37 @@ console.log(reporter(file))
 > Other linters (such as ESLint) almost always use errors.
 > Why?
 > Those tools *only* check code style.
-> They don’t generate, transform, and format code, which is what rehype and
-> unified focus on, too.
-> Errors in unified mean the same as an exception in your JavaScript code: a
-> crash.
-> That’s why we use warnings instead, because we continue checking more HTML and
-> continue running more plugins.
+> They don’t generate, transform, and format code,
+> which is what rehype and unified focus on, too.
+> Errors in unified mean the same as an exception in your JavaScript code:
+> a crash.
+> That’s why we use warnings instead,
+> because we continue checking more HTML and continue running more plugins.
 
 ## Syntax
 
-HTML is parsed according to WHATWG HTML (the living standard), which is also
-followed by all browsers.
+HTML is parsed according to WHATWG HTML (the living standard),
+which is also followed by all browsers.
 
 ## Syntax tree
 
 The syntax tree format used in rehype is [hast][github-hast].
-
-## Types
-
-This package is fully typed with [TypeScript][].
-It exports the additional types [`ErrorCode`][api-error-code],
-[`ErrorSeverity`][api-error-severity], and
-[`Options`][api-options].
 
 ## Compatibility
 
 Projects maintained by the unified collective are compatible with maintained
 versions of Node.js.
 
-When we cut a new major release, we drop support for unmaintained versions of
-Node.
-This means we try to keep the current release line, `rehype-parse@^9`,
+When we cut a new major release,
+we drop support for unmaintained versions of Node.
+This means we try to keep the current release line,
+`rehype-parse@9`,
 compatible with Node.js 16.
 
 ## Security
 
-As **rehype** works on HTML and improper use of HTML can open you up to a
+As **rehype** works on HTML,
+and improper use of HTML can open you up to a
 [cross-site scripting (XSS)][wikipedia-xss] attack,
 use of rehype can also be unsafe.
 Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
@@ -413,17 +416,22 @@ Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
 Use of rehype plugins could also open you up to other attacks.
 Carefully assess each plugin and the risks involved in using them.
 
-For info on how to submit a report, see our [security policy][health-security].
+For info on how to submit a report,
+see our [security policy][health-security].
 
 ## Contribute
 
-See [`contributing.md`][health-contributing] in [`rehypejs/.github`][health] for
-ways to get started.
+See
+[`contributing.md`][health-contributing]
+in
+[`rehypejs/.github`][health]
+for ways to get started.
 See [`support.md`][health-support] for ways to get help.
 
 This project has a [code of conduct][health-coc].
-By interacting with this repository, organization, or community you agree to
-abide by its terms.
+By interacting with this repository,
+organization,
+or community you agree to abide by its terms.
 
 ## Sponsor
 

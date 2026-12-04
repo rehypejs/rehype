@@ -9,7 +9,12 @@ export type {CharacterReferences, Options} from 'hast-util-to-html'
 // because TS generates wrong types for functions that use `this`.
 // TS makes them into classes which is incorrect.
 /**
- * Plugin to add support for serializing as HTML.
+ * Plugin to add support for serializing to HTML.
+ *
+ * > 👉 **Note**: this is not an XML serializer.
+ * > It supports SVG as embedded in HTML.
+ * > It does not support the features available in XML.
+ * > Use `xast-util-to-xml` to serialize XML.
  *
  * @this
  *   Unified processor.

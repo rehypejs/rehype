@@ -5,8 +5,8 @@
 [![Downloads][badge-downloads-image]][badge-downloads-url]
 [![Size][badge-size-image]][badge-size-url]
 
-**[unified][github-unified]** processor to add support for parsing from HTML and
-serializing to HTML.
+**[unified][github-unified]** processor to add support for parsing from HTML
+and serializing to HTML.
 
 ## Contents
 
@@ -20,7 +20,6 @@ serializing to HTML.
   * [Example: passing options to `rehype-parse`, `rehype-stringify`](#example-passing-options-to-rehype-parse-rehype-stringify)
 * [Syntax](#syntax)
 * [Syntax tree](#syntax-tree)
-* [Types](#types)
 * [Compatibility](#compatibility)
 * [Security](#security)
 * [Contribute](#contribute)
@@ -39,34 +38,33 @@ for info on what the rehype ecosystem is.
 
 ## When should I use this?
 
-You can use this package when you want to use unified, have HTML as input, and
-want HTML as output.
+You can use this package when you want to use unified,
+have HTML as input,
+and want HTML as output.
 This package is a shortcut for
 `unified().use(rehypeParse).use(rehypeStringify)`.
-When the input isn’t HTML (meaning you don’t need `rehype-parse`) or the
-output is not HTML (you don’t need `rehype-stringify`), it’s recommended to
-use `unified` directly.
+When the input isn’t HTML (meaning you don’t need `rehype-parse`)
+or the output is not HTML (you don’t need `rehype-stringify`),
+it’s recommended to use `unified` directly.
 
-When you’re in a browser, trust your content, don’t need positional info on
-nodes or formatting options, and value a smaller bundle size, you can use
-[`rehype-dom`][github-rehype-dom] instead.
+When you’re in a browser,
+trust your content,
+don’t need positional info on nodes or formatting options,
+and value a smaller bundle size,
+you can use [`rehype-dom`][github-rehype-dom] instead.
 
 When you want to inspect and format HTML files in a project on the command
-line, you can use [`rehype-cli`][file-rehype-cli].
+line,
+you can use [`rehype-cli`][file-rehype-cli].
 
 ## Install
 
 This package is [ESM only][github-gist-esm].
-In Node.js (version 16+), install with [npm][npmjs-install]:
+In Node.js (version 16+),
+install with [npm][npmjs-install]:
 
 ```sh
 npm install rehype
-```
-
-In Deno with [`esm.sh`][esmsh]:
-
-```js
-import {rehype} from 'https://esm.sh/rehype@13'
 ```
 
 In browsers with [`esm.sh`][esmsh]:
@@ -116,6 +114,7 @@ console.error(String(file))
 
 This package exports the identifier [`rehype`][api-rehype].
 There is no default export.
+It exports no additional [TypeScript][] types.
 
 ### `rehype()`
 
@@ -126,14 +125,24 @@ Create a new unified processor that already uses
 You can add more plugins with `use`.
 See [`unified`][github-unified] for more information.
 
+###### Parameters
+
+There are no parameters.
+
+###### Returns
+
+New unified processor (`Processor`).
+
 ## Examples
 
 ### Example: passing options to `rehype-parse`, `rehype-stringify`
 
-When you use `rehype-parse` or `rehype-stringify` manually you can pass options
-directly to them with `use`.
-Because both plugins are already used in `rehype`, that’s not possible.
-To define options for them, you can instead pass options to `data`:
+When you use `rehype-parse` or `rehype-stringify` manually,
+you can pass options directly to them with `use`.
+Because both plugins are already used in `rehype`,
+that’s not possible.
+To define options for them,
+you can instead pass options to `data`:
 
 ```js
 import {rehype} from 'rehype'
@@ -172,24 +181,21 @@ which is also followed by all browsers.
 
 The syntax tree format used in rehype is [hast][github-hast].
 
-## Types
-
-This package is fully typed with [TypeScript][].
-It exports no additional types.
-
 ## Compatibility
 
 Projects maintained by the unified collective are compatible with maintained
 versions of Node.js.
 
-When we cut a new major release, we drop support for unmaintained versions of
-Node.
-This means we try to keep the current release line, `rehype@^13`, compatible
-with Node.js 16.
+When we cut a new major release,
+we drop support for unmaintained versions of Node.
+This means we try to keep the current release line,
+`rehype@13`,
+compatible with Node.js 16.
 
 ## Security
 
-As **rehype** works on HTML, and improper use of HTML can open you up to a
+As **rehype** works on HTML,
+and improper use of HTML can open you up to a
 [cross-site scripting (XSS)][wikipedia-xss] attack,
 use of rehype can also be unsafe.
 Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
@@ -197,17 +203,22 @@ Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
 Use of rehype plugins could also open you up to other attacks.
 Carefully assess each plugin and the risks involved in using them.
 
-For info on how to submit a report, see our [security policy][health-security].
+For info on how to submit a report,
+see our [security policy][health-security].
 
 ## Contribute
 
-See [`contributing.md`][health-contributing] in [`rehypejs/.github`][health] for
-ways to get started.
+See
+[`contributing.md`][health-contributing]
+in
+[`rehypejs/.github`][health]
+for ways to get started.
 See [`support.md`][health-support] for ways to get help.
 
 This project has a [code of conduct][health-coc].
-By interacting with this repository, organization, or community you agree to
-abide by its terms.
+By interacting with this repository,
+organization,
+or community you agree to abide by its terms.
 
 ## Sponsor
 

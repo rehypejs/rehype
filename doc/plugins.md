@@ -267,28 +267,35 @@ with virtual files.
 
 To use a plugin programmatically,
 call the [`use()`][github-unified-use] function.
-To use plugin with `rehype-cli`, pass a [`--use` flag][github-unified-args-use]
+To use a plugin with `rehype-cli`,
+pass a [`--use` flag][github-unified-args-use]
 or specify it in a
 [configuration file][github-unified-engine-configure-plugins].
 
 ## Create plugins
 
-To create a plugin, first read up on the
-[concept of plugins][github-unified-plugin].
+To create a plugin,
+first read up on the [concept of plugins][github-unified-plugin].
 Then, read the
 [guide on “Creating a plugin with unified”][unifiedjs-create-a-plugin].
-Finally, take one of existing plugins, which looks similar to what you’re about
-to make, and work from there.
-If you get stuck, [discussions][github-discussions] is a good place to get help.
+Finally,
+take one of existing plugins,
+which looks similar to what you’re about to make,
+and work from there.
+If you get stuck,
+[discussions][github-discussions] is a good place to get help.
 
 You should pick a name prefixed by `'rehype-'` (such as `rehype-format`).
 **Do not use the `rehype-` prefix** if the thing you create doesn’t work with
-`rehype().use()`: it isn’t a “plugin” and will confuse users.
-If it works with hast, use `'hast-util-'`, if it works with any unist tree, use
-`unist-util-`, and if it works with virtual files, use `vfile-`.
+`rehype().use()`:
+it isn’t a “plugin” and will confuse users.
+If it works with hast, use `'hast-util-'`,
+if it works with any unist tree, use `unist-util-`,
+and if it works with virtual files, use `vfile-`.
 
-Use default exports to expose plugins from your packages, add `rehype-plugin`
-keywords in `package.json`, add a `rehype-plugin` topic to your repo on GitHub,
+Use default exports to expose plugins from your packages,
+add `rehype-plugin` keywords in `package.json`,
+add a `rehype-plugin` topic to your repo on GitHub,
 and create a pull request to add the plugin here on this page!
 
 <!--Definitions:-->

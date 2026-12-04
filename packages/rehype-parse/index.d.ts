@@ -12,6 +12,12 @@ export type {Options} from './lib/index.js'
 /**
  * Plugin to add support for parsing from HTML.
  *
+ * > 👉 **Note**: this is not an XML parser.
+ * > It supports SVG as embedded in HTML.
+ * > It does not support the features available in XML.
+ * > Passing SVG files might break but fragments of modern SVG should be fine.
+ * > Use `xast-util-from-xml` to parse XML.
+ *
  * @this
  *   Unified processor.
  * @param

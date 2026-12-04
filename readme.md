@@ -7,7 +7,7 @@
 
 **rehype** is a tool that transforms HTML with plugins.
 These plugins can inspect and change the HTML.
-You can use rehype on the server, the client, CLIs, deno, etc.
+You can use rehype on the server, the client, CLIs, etc.
 
 ## Intro
 
@@ -149,20 +149,23 @@ This GitHub repository is a monorepo that contains the following packages:
 * [`rehype-stringify`][file-rehype-stringify]
   — plugin to take a syntax tree (hast) and turn it into HTML as output
 * [`rehype`][file-rehype-core]
-  — `unified`, `rehype-parse`, and `rehype-stringify`, useful when input and
-  output are HTML
+  — `unified`, `rehype-parse`, and `rehype-stringify`,
+  useful when input and output are HTML
 * [`rehype-cli`][file-rehype-cli]
   — CLI around `rehype` to inspect and format HTML in scripts
 
 ## When should I use this?
 
-Depending on the input you have and output you want, you can use different parts
-of rehype.
-If the input is HTML, you can use `rehype-parse` with `unified`.
-If the output is HTML, you can use `rehype-stringify` with `unified`
-If both the input and output are HTML, you can use `rehype` on its own.
-When you want to inspect and format HTML files in a project, you can use
-`rehype-cli`.
+Depending on the input you have and output you want,
+you can use different parts of rehype.
+If the input is HTML,
+you can use `rehype-parse` with `unified`.
+If the output is HTML,
+you can use `rehype-stringify` with `unified`.
+If both the input and output are HTML,
+you can use `rehype` on its own.
+When you want to inspect and format HTML files in a project,
+you can use `rehype-cli`.
 
 ## Plugins
 
@@ -179,13 +182,13 @@ Here are three good ways to find plugins:
 
 Some plugins are maintained by us here in the `@rehypejs` organization while
 others are maintained by folks elsewhere.
-Anyone can make rehype plugins, so as always when choosing whether to include
-dependencies in your project, make sure to carefully assess the quality of
-rehype plugins too.
+Anyone can make rehype plugins,
+so as always when choosing whether to include dependencies in your project,
+make sure to carefully assess the quality of rehype plugins too.
 
 ## Types
 
-The rehype organization and the unified collective as a whole is fully typed
+The rehype organization and the unified collective as a whole are fully typed
 with [TypeScript][].
 Types for hast are available in [`@types/hast`][github-types-hast].
 
@@ -194,33 +197,39 @@ Types for hast are available in [`@types/hast`][github-types-hast].
 Projects maintained by the unified collective are compatible with maintained
 versions of Node.js.
 
-When we cut a new major release, we drop support for unmaintained versions of
-Node.
-This means we try to keep the current release line compatible with Node.js 16.
+When we cut a new major release,
+we drop support for unmaintained versions of Node.
+This means we try to keep the current release lines of our packages compatible
+with Node.js 16.
 
 ## Security
 
 As improper use of HTML can open you up to a
-[cross-site scripting (XSS)][wikipedia-xss] attacks,
+[cross-site scripting (XSS)][wikipedia-xss] attack,
 use of rehype can also be unsafe.
 Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
 
 Use of rehype plugins could also open you up to other attacks.
 Carefully assess each plugin and the risks involved in using them.
 
-For info on how to submit a report, see our [security policy][health-security].
+For info on how to submit a report,
+see our [security policy][health-security].
 
 ## Contribute
 
-See [`contributing.md`][health-contributing] in [`rehypejs/.github`][health] for
-ways to get started.
+See
+[`contributing.md`][health-contributing]
+in
+[`rehypejs/.github`][health]
+for ways to get started.
 See [`support.md`][health-support] for ways to get help.
-Join us in [Discussions][github-discussions] to chat with the community and
-contributors.
+Join us in [Discussions][github-discussions]
+to chat with the community and contributors.
 
 This project has a [code of conduct][health-coc].
-By interacting with this repository, organization, or community you agree to
-abide by its terms.
+By interacting with this repository,
+organization,
+or community you agree to abide by its terms.
 
 ## Sponsor
 
