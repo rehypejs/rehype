@@ -27,6 +27,8 @@ More plugins can be found on GitHub tagged with the
 
 The list of plugins:
 
+* [`@shikijs/rehype`](https://github.com/shikijs/shiki/tree/main/packages/rehype)
+  — syntax highlight code blocks with Shiki
 * [`rehype-accessible-emojis`](https://github.com/GaiAma/Coding4GaiAma/tree/HEAD/packages/rehype-accessible-emojis)
   — make emojis accessible adding role & aria-label
 * [`rehype-annotate`](https://github.com/baldurbjarnason/rehype-annotate)
@@ -205,8 +207,6 @@ The list of plugins:
   — enrich HTML images with semantic elements and customizable features
 * [`rehype-shift-heading`](https://github.com/rehypejs/rehype-shift-heading)
   — change the rank of headings
-* [`rehype-shiki`](https://github.com/rsclarke/rehype-shiki)
-  — syntax highlight code blocks with Shiki
 * [`rehype-slots`](https://github.com/marekweb/rehype-slots)
   — replace slot elements with injected content
 * [`rehype-slug`](https://github.com/rehypejs/rehype-slug)
