@@ -1,9 +1,10 @@
-![rehype][logo]
+![rehype][file-logo]
 
 # Plugins
 
 **rehype** is a tool that transforms HTML with plugins.
-See [the monorepo readme][rehype] for info on what the rehype ecosystem is.
+See [the monorepo readme][github-rehype]
+for info on what the rehype ecosystem is.
 This page lists existing plugins.
 
 ## Contents
@@ -15,14 +16,14 @@ This page lists existing plugins.
 
 ## List of plugins
 
-See [`awesome-rehype`][awesome-rehype] for the most awesome projects in the
-ecosystem.
+See [`awesome-rehype`][github-awesome-rehype] for the most awesome projects in
+the ecosystem.
 More plugins can be found on GitHub tagged with the
-[`rehype-plugin` topic][topic].
+[`rehype-plugin` topic][github-topic-rehype-plugin].
 
 > 💡 **Tip**: rehype plugins work with HTML and **remark** plugins work with
 > markdown.
-> See remark’s [List of plugins][remark-plugins] for more plugins.
+> See remark’s [List of plugins][github-remark-plugins] for more plugins.
 
 The list of plugins:
 
@@ -249,25 +250,30 @@ The list of plugins:
 
 ## List of utilities
 
-See [hast][hast-util] for a list of utilities that work with the syntax tree.
-See [unist][unist-util] for other utilities which work with hast and other
-syntax trees too.
-Finally, see [vfile][vfile-util] for a list of utilities working with virtual
-files.
+See [hast][github-hast-utilities] for a list of utilities that work with the
+syntax tree.
+See [unist][github-unist-utilities] for other utilities which work with hast and
+other syntax trees too.
+Finally, see [vfile][github-vfile-utilities] for a list of utilities working
+with virtual files.
 
 ## Use plugins
 
-To use a plugin programmatically, call the [`use()`][unified-use] function.
-To use plugin with `rehype-cli`, pass a [`--use` flag][unified-args-use] or
-specify it in a [configuration file][config-file-use].
+To use a plugin programmatically,
+call the [`use()`][github-unified-use] function.
+To use plugin with `rehype-cli`, pass a [`--use` flag][github-unified-args-use]
+or specify it in a
+[configuration file][github-unified-engine-configure-plugins].
 
 ## Create plugins
 
-To create a plugin, first read up on the [concept of plugins][unified-plugins].
-Then, read the [guide on “Creating a plugin with unified”][guide].
+To create a plugin, first read up on the
+[concept of plugins][github-unified-plugin].
+Then, read the
+[guide on “Creating a plugin with unified”][unifiedjs-create-a-plugin].
 Finally, take one of existing plugins, which looks similar to what you’re about
 to make, and work from there.
-If you get stuck, [discussions][] is a good place to get help.
+If you get stuck, [discussions][github-discussions] is a good place to get help.
 
 You should pick a name prefixed by `'rehype-'` (such as `rehype-format`).
 **Do not use the `rehype-` prefix** if the thing you create doesn’t work with
@@ -281,30 +287,30 @@ and create a pull request to add the plugin here on this page!
 
 <!--Definitions:-->
 
-[awesome-rehype]: https://github.com/rehypejs/awesome-rehype
+[file-logo]: https://raw.githubusercontent.com/rehypejs/rehype/cb624bd/logo.svg?sanitize=true
 
-[config-file-use]: https://github.com/unifiedjs/unified-engine/blob/main/doc/configure.md#plugins
+[github-awesome-rehype]: https://github.com/rehypejs/awesome-rehype
 
-[discussions]: https://github.com/rehypejs/rehype/discussions
+[github-discussions]: https://github.com/rehypejs/rehype/discussions
 
-[guide]: https://unifiedjs.com/learn/guide/create-a-plugin/
+[github-hast-utilities]: https://github.com/syntax-tree/hast#list-of-utilities
 
-[hast-util]: https://github.com/syntax-tree/hast#list-of-utilities
+[github-rehype]: https://github.com/rehypejs/rehype
 
-[logo]: https://raw.githubusercontent.com/rehypejs/rehype/cb624bd/logo.svg?sanitize=true
+[github-remark-plugins]: https://github.com/remarkjs/remark/blob/main/doc/plugins.md#list-of-plugins
 
-[rehype]: https://github.com/rehypejs/rehype
+[github-topic-rehype-plugin]: https://github.com/topics/rehype-plugin
 
-[remark-plugins]: https://github.com/remarkjs/remark/blob/main/doc/plugins.md#list-of-plugins
+[github-unified-args-use]: https://github.com/unifiedjs/unified-args#--use-plugin
 
-[topic]: https://github.com/topics/rehype-plugin
+[github-unified-engine-configure-plugins]: https://github.com/unifiedjs/unified-engine/blob/main/doc/configure.md#plugins
 
-[unified-args-use]: https://github.com/unifiedjs/unified-args#--use-plugin
+[github-unified-plugin]: https://github.com/unifiedjs/unified#plugin
 
-[unified-plugins]: https://github.com/unifiedjs/unified#plugin
+[github-unified-use]: https://github.com/unifiedjs/unified#processoruseplugin-options
 
-[unified-use]: https://github.com/unifiedjs/unified#processoruseplugin-options
+[github-unist-utilities]: https://github.com/syntax-tree/unist#unist-utilities
 
-[unist-util]: https://github.com/syntax-tree/unist#unist-utilities
+[github-vfile-utilities]: https://github.com/vfile/vfile#utilities
 
-[vfile-util]: https://github.com/vfile/vfile#utilities
+[unifiedjs-create-a-plugin]: https://unifiedjs.com/learn/guide/create-a-plugin/

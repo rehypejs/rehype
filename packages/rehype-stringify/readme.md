@@ -1,14 +1,11 @@
 # rehype-stringify
 
-[![Build][build-badge]][build]
-[![Coverage][coverage-badge]][coverage]
-[![Downloads][downloads-badge]][downloads]
-[![Size][size-badge]][size]
-[![Sponsors][sponsors-badge]][collective]
-[![Backers][backers-badge]][collective]
-[![Chat][chat-badge]][chat]
+[![Build][badge-build-image]][badge-build-url]
+[![Coverage][badge-coverage-image]][badge-coverage-url]
+[![Downloads][badge-downloads-image]][badge-downloads-url]
+[![Size][badge-size-image]][badge-size-url]
 
-**[rehype][]** plugin to add support for serializing to HTML.
+**[rehype][github-rehype]** plugin to add support for serializing to HTML.
 
 ## Contents
 
@@ -31,38 +28,41 @@
 
 ## What is this?
 
-This package is a [unified][] ([rehype][]) plugin that defines how to take a
-syntax tree as input and turn it into serialized HTML.
+This package is a [unified][github-unified] ([rehype][github-rehype]) plugin
+that defines how to take a syntax tree as input and turn it into
+serialized HTML.
 When it’s used, HTML is serialized as the final result.
 
-See [the monorepo readme][rehype] for info on what the rehype ecosystem is.
+See [the monorepo readme][github-rehype]
+for info on what the rehype ecosystem is.
 
 ## When should I use this?
 
 This plugin adds support to unified for serializing HTML.
 If you also need to parse HTML, you can alternatively use
-[`rehype`][rehype-core], which combines unified,
-[`rehype-parse`][rehype-parse], and this plugin.
+[`rehype`][file-rehype-core], which combines unified,
+[`rehype-parse`][file-rehype-parse], and this plugin.
 
 When you are in a browser, trust your content, don’t need formatting options,
 and value a smaller bundle size, you can use
-[`rehype-dom-stringify`][rehype-dom-stringify] instead.
+[`rehype-dom-stringify`][github-rehype-dom-stringify] instead.
 
 If you don’t use plugins and have access to a syntax tree, you can directly use
-[`hast-util-to-html`][hast-util-to-html], which is used inside this plugin.
+[`hast-util-to-html`][github-hast-util-to-html], which is used inside this
+plugin.
 rehype focusses on making it easier to transform content by abstracting such
 internals away.
 
-A different plugin, [`rehype-format`][rehype-format], improves the readability
-of HTML source code as it adds insignificant but pretty whitespace between
-elements.
-There is also the preset [`rehype-minify`][rehype-minify] for when you want the
-inverse: minified and mangled HTML.
+A different plugin, [`rehype-format`][github-rehype-format], improves the
+readability of HTML source code as it adds insignificant but pretty whitespace
+between elements.
+There is also the preset [`rehype-minify`][github-rehype-minify] for when you
+want the inverse: minified and mangled HTML.
 
 ## Install
 
-This package is [ESM only][esm].
-In Node.js (version 16+), install with [npm][]:
+This package is [ESM only][github-gist-esm].
+In Node.js (version 16+), install with [npm][npmjs-install]:
 
 ```sh
 npm install rehype-stringify
@@ -165,7 +165,7 @@ Configuration (TypeScript type).
 > 👉 **Note**: this is not an XML serializer.
 > It supports SVG as embedded in HTML.
 > It does not support the features available in XML.
-> Use [`xast-util-to-xml`][xast-util-to-xml] to serialize XML.
+> Use [`xast-util-to-xml`][github-xast-util-to-xml] to serialize XML.
 
 ###### Fields
 
@@ -173,8 +173,8 @@ Configuration (TypeScript type).
   — do not encode some characters which cause XSS vulnerabilities in older
   browsers
 * `allowDangerousHtml` (`boolean`, default: `false`)
-  — allow [`Raw`][raw] nodes and insert them as raw HTML; when `false`, `Raw`
-  nodes are encoded
+  — allow [`Raw`][github-mdast-util-to-hast-raw] nodes and insert them as raw
+  HTML; when `false`, `Raw` nodes are encoded
 * `allowParseErrors` (`boolean`, default: `false`)
   — do not encode characters which cause parse errors (even though they
   work), to save bytes; not used in the SVG space.
@@ -229,7 +229,7 @@ Configuration (TypeScript type).
 * `upperDoctype` (`boolean`, default: `false`).
   — use a `<!DOCTYPE…` instead of `<!doctype…`; useless except for XHTML
 * `voids` (`Array<string>`, default:
-  [`html-void-elements`][html-void-elements])
+  [`html-void-elements`][github-html-void-elements])
   — tag names of elements to serialize without closing tag; not used in the
   SVG space
 
@@ -240,7 +240,7 @@ followed by all browsers.
 
 ## Syntax tree
 
-The syntax tree format used in rehype is [hast][].
+The syntax tree format used in rehype is [hast][github-hast].
 
 ## Types
 
@@ -262,27 +262,28 @@ compatible with Node.js 16.
 ## Security
 
 As **rehype** works on HTML, and improper use of HTML can open you up to a
-[cross-site scripting (XSS)][xss] attack, use of rehype can also be unsafe.
-Use [`rehype-sanitize`][rehype-sanitize] to make the tree safe.
+[cross-site scripting (XSS)][wikipedia-xss] attack,
+use of rehype can also be unsafe.
+Use [`rehype-sanitize`][github-rehype-sanitize] to make the tree safe.
 
 Use of rehype plugins could also open you up to other attacks.
 Carefully assess each plugin and the risks involved in using them.
 
-For info on how to submit a report, see our [security policy][security].
+For info on how to submit a report, see our [security policy][health-security].
 
 ## Contribute
 
-See [`contributing.md`][contributing] in [`rehypejs/.github`][health] for ways
-to get started.
-See [`support.md`][support] for ways to get help.
+See [`contributing.md`][health-contributing] in [`rehypejs/.github`][health] for
+ways to get started.
+See [`support.md`][health-support] for ways to get help.
 
-This project has a [code of conduct][coc].
+This project has a [code of conduct][health-coc].
 By interacting with this repository, organization, or community you agree to
 abide by its terms.
 
 ## Sponsor
 
-Support this effort and give back by sponsoring on [OpenCollective][collective]!
+Support this effort and give back by sponsoring on [OpenCollective][]!
 
 <table>
 <tr valign="middle">
@@ -353,7 +354,7 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 ## License
 
-[MIT][license] © [Titus Wormer][author]
+[MIT][file-license] © [Titus Wormer][wooorm]
 
 <!-- Definitions -->
 
@@ -363,80 +364,72 @@ Support this effort and give back by sponsoring on [OpenCollective][collective]!
 
 [api-rehype-stringify]: #unifieduserehypestringify-options
 
-[author]: https://wooorm.com
+[badge-build-image]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
 
-[backers-badge]: https://opencollective.com/unified/backers/badge.svg
+[badge-build-url]: https://github.com/rehypejs/rehype/actions
 
-[build]: https://github.com/rehypejs/rehype/actions
+[badge-coverage-image]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
 
-[build-badge]: https://github.com/rehypejs/rehype/workflows/main/badge.svg
+[badge-coverage-url]: https://codecov.io/github/rehypejs/rehype
 
-[chat]: https://github.com/rehypejs/rehype/discussions
+[badge-downloads-image]: https://img.shields.io/npm/dm/rehype-stringify.svg
 
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+[badge-downloads-url]: https://www.npmjs.com/package/rehype-stringify
 
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+[badge-size-image]: https://img.shields.io/bundlejs/size/rehype-stringify
 
-[collective]: https://opencollective.com/unified
-
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
-
-[coverage]: https://codecov.io/github/rehypejs/rehype
-
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype.svg
-
-[downloads]: https://www.npmjs.com/package/rehype-stringify
-
-[downloads-badge]: https://img.shields.io/npm/dm/rehype-stringify.svg
-
-[esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
+[badge-size-url]: https://bundlejs.com/?q=rehype-stringify
 
 [esmsh]: https://esm.sh
 
-[hast]: https://github.com/syntax-tree/hast
+[file-license]: https://github.com/rehypejs/rehype/blob/main/license
 
-[hast-util-to-html]: https://github.com/syntax-tree/hast-util-to-html
+[file-rehype-core]: ../rehype/
 
-[health]: https://github.com/rehypejs/.github
+[file-rehype-parse]: ../rehype-parse/
 
-[html-void-elements]: https://github.com/wooorm/html-void-elements
+[github-gist-esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
 
-[license]: https://github.com/rehypejs/rehype/blob/main/license
+[github-hast]: https://github.com/syntax-tree/hast
 
-[npm]: https://docs.npmjs.com/cli/install
+[github-hast-util-to-html]: https://github.com/syntax-tree/hast-util-to-html
+
+[github-html-void-elements]: https://github.com/wooorm/html-void-elements
 
 <!-- To do: use `remark-rehype` link if that’s released? -->
 
-[raw]: https://github.com/syntax-tree/mdast-util-to-hast?tab=readme-ov-file#raw
+[github-mdast-util-to-hast-raw]: https://github.com/syntax-tree/mdast-util-to-hast?tab=readme-ov-file#raw
 
-[rehype]: https://github.com/rehypejs/rehype
+[github-rehype]: https://github.com/rehypejs/rehype
 
-[rehype-core]: ../rehype/
+[github-rehype-dom-stringify]: https://github.com/rehypejs/rehype-dom/tree/main/packages/rehype-dom-stringify
 
-[rehype-dom-stringify]: https://github.com/rehypejs/rehype-dom/tree/main/packages/rehype-dom-stringify
+[github-rehype-format]: https://github.com/rehypejs/rehype-format
 
-[rehype-format]: https://github.com/rehypejs/rehype-format
+[github-rehype-minify]: https://github.com/rehypejs/rehype-minify
 
-[rehype-minify]: https://github.com/rehypejs/rehype-minify
+[github-rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
 
-[rehype-parse]: ../rehype-parse/
+[github-unified]: https://github.com/unifiedjs/unified
 
-[rehype-sanitize]: https://github.com/rehypejs/rehype-sanitize
+[github-xast-util-to-xml]: https://github.com/syntax-tree/xast-util-to-xml
 
-[security]: https://github.com/rehypejs/.github/blob/main/security.md
+[health]: https://github.com/rehypejs/.github
 
-[size]: https://bundlejs.com/?q=rehype-stringify
+[health-coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
 
-[size-badge]: https://img.shields.io/bundlejs/size/rehype-stringify
+[health-contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
 
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+[health-security]: https://github.com/rehypejs/.github/blob/main/security.md
 
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
+[health-support]: https://github.com/rehypejs/.github/blob/main/support.md
+
+[npmjs-install]: https://docs.npmjs.com/cli/install
+
+[opencollective]: https://opencollective.com/unified
 
 [typescript]: https://www.typescriptlang.org
 
-[unified]: https://github.com/unifiedjs/unified
+[wikipedia-xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
 
-[xast-util-to-xml]: https://github.com/syntax-tree/xast-util-to-xml
-
-[xss]: https://en.wikipedia.org/wiki/Cross-site_scripting
+[wooorm]: https://wooorm.com
