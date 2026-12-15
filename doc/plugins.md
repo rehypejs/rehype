@@ -103,6 +103,8 @@ The list of plugins:
   — add `translate="no"` to KaTeX blocks to prevent translation
 * [`rehype-lini`](https://github.com/monfa-red/rehype-lini)
   — render Lini diagrams as inline SVG
+* [`rehype-link-favicons`](https://github.com/ikhattab/rehype-link-favicons)
+  — inline favicons next to external links at build time
 * [`rehype-lodash-template`](https://github.com/viktor-yakubiv/rehype-lodash-template)
   — replace template strings with values from the dictionary
 * [`rehype-mathjax`](https://github.com/remarkjs/remark-math/tree/main/packages/rehype-mathjax)
