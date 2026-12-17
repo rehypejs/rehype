@@ -105,6 +105,8 @@ The list of plugins:
   — render Lini diagrams as inline SVG
 * [`rehype-lodash-template`](https://github.com/viktor-yakubiv/rehype-lodash-template)
   — replace template strings with values from the dictionary
+* [`rehype-lottie`](https://github.com/zakarialaoui10/rehype-plugins/blob/main/packages/lottie/README.md)
+  — renders **Lottie** animations from a JSON file URL or inline animation data.
 * [`rehype-mathjax`](https://github.com/remarkjs/remark-math/tree/main/packages/rehype-mathjax)
   — render math with MathJax
 * [`rehype-mathml`](https://github.com/Daiji256/rehype-mathml)
